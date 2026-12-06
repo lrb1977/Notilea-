@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T17:34:59.349Z",
+  "generatedAt": "2026-12-06T17:31:41.670Z",
   "localFeedUrl": "https://news.google.com/rss/search?q=(%22Nanawa%22%20%22Presidente%20Hayes%22%20OR%20%22Nueva%20Asunci%C3%B3n%22%20%22Presidente%20Hayes%22)%20after%3A2026-01-01&hl=es-419&gl=PY&ceid=PY:es-419",
   "paisSources": [
     "abc.com.py",
@@ -9,131 +9,227 @@
   ],
   "items": [
     {
-      "title": "Ya las caravanas de los promeseros, rumbo Tupâsy rendápe",
-      "link": "https://www.popular.com.py/2026/12/05/ya-las-caravanas-de-los-promeseros-rumbo-tupasy-rendape/",
-      "source": "Popular",
-      "sourceDomain": "popular.com.py",
-      "pubDate": "Sat, 05 Dec 2026 17:24:40 +0000",
-      "category": "pais"
+      "title": "Presidente Hayes conoció a los campeones del portal del chaco",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS2s2X0h6UkV1ODVGRFhCR0czbVBsLWhaa1czMlZ0RHlfZXJ4cFJSY0J0OEprdF9YMnNTTXVWZ1F4dWVGS19sZWVCY3lPNHFHWlZhU0JtbnY2V0QzSU54TWt6Zko5QWgxV3lJUzhNRjNqWmUtQlJOWTl0Y3pKOFJhTEZfUkdFUlFKRzhCdjNn?oc=5",
+      "source": "Secretaria Nacional de Deportes – SND",
+      "sourceDomain": null,
+      "pubDate": "Fri, 03 Jul 2026 07:00:00 GMT",
+      "category": "barrio"
     },
     {
-      "title": "Ueno: Inversores de fondos mutuos ya empezaron a cobrar",
-      "link": "https://www.abc.com.py/economia/2026/12/05/ueno-inversores-de-fondos-mutuos-ya-empezaron-a-cobrar/",
+      "title": "Feudo de Bachi: A las puertas de las elecciones, apuran manejo político en Nueva Asunción y Nanawa",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY3pHWXZYRzFHRjhmeWh1MlhkTUdBRTFTcGN4WHdicS1JTV9vSldyaFhTY25PUHBCSXBlanJVdTNWOGVPMERzMVZQS3FPM1hlYlRtYnFhTmtJU1NJRFZjUDV3UEVtOWp5Z1NkVHFVeUwwUVJ0TWRXRURobGNXckloaGhueGdCeFhuUlV4UHVScmdaaDRjLTV3Z0F0aHhQRG15XzZDOGY1T3ZJWlRyODRzV052ZVZQV1NqUnVzU2ozLXBBMC1Mb0drWnU2UXFuZTdJdTJ1ZldBaw?oc=5",
+      "source": "ABC Color",
+      "sourceDomain": null,
+      "pubDate": "Sat, 05 Sep 2026 07:00:00 GMT",
+      "category": "barrio"
+    },
+    {
+      "title": "Buscan flexibilizar horario de portón sobre pasarela entre Clorinda y Nanawa",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUjFPNm5WRkdNdGdPTHE5X19sS1RYcm5EeFNVUDB5bVd4N1g4LUVzYkthaDJkVE8xQ3dZTjk3c0Z2UHRxcmk4YWVRZWFadGQ1OTJKcWpPZVFyOXcwZUpJaUFnaHozLVRrZm15X09ET2t5b1FPLVY2ME5UeGI5M0lFSmU0VC1xRFB3Um42SmNCRVJPUXpRcThETXJhR0NKY0FlZzY5NFU1MjdKR0ZxUUt4N1hDbXBEVVk?oc=5",
+      "source": "Más Encarnación",
+      "sourceDomain": null,
+      "pubDate": "Sat, 29 Aug 2026 07:00:00 GMT",
+      "category": "barrio"
+    },
+    {
+      "title": "Nanawa: Hallan camioneta similar a usada en crimen de Eusebio Ayala",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb2JZbnU0a1dUbGstRmJsM1JHUlQ3cUFPY1lXbEExakJkVnozSTlNSUJ1bmw2U3p4WEgxU2k4OTU0LTJqNGpsVDR2eG1zTlVIMmpiLUw3M000bzYwNFZ4ekVVZ0JESlJ5bGxJV2hsVEZHUk5ELUNyWFhtUV9Yc1pwNTRic0xVTUF3QnpYRWZOcndLNk1mTHJwZVljb1VrSkRQN2l5RzVBNllSMWgxd0E?oc=5",
+      "source": "NPY",
+      "sourceDomain": null,
+      "pubDate": "Fri, 02 Oct 2026 07:00:00 GMT",
+      "category": "barrio"
+    },
+    {
+      "title": "Nanawa: intendente oculta datos y retiene salarios porque tiene respaldo de Bachi, denuncian concejales",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNEpHbnYzbzVtMFVtTG1fSTVrYUlEZEYxLTBocHItSmxJME1BNVBOU2cyV3pMbElxazNWTE9TVVdmeThVclhZRVFzck50SE9ILVczVmsyZzgzN2Nob0dvaDBRYnhmTE1oZnc2aTJRWnZLVkxwWGx0bUNELUYwdU80NHRUaFotMnpiQjFuQVMwX0hYMkRJNGgycWppaWNHTkdnY1Z0aGxYMXRxYWljRmlfTjBNSmdKLWJma2VTNUlPOGJxQ1NWa1ZwejNSTUg3bk9IdVVFMzg0b3FUMU11OUE?oc=5",
+      "source": "ABC Color",
+      "sourceDomain": null,
+      "pubDate": "Fri, 21 Aug 2026 07:00:00 GMT",
+      "category": "barrio"
+    },
+    {
+      "title": "No hay respuestas a denuncias contra el intendente de Nanawa",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ0FaT1VvdWlpbnktbXNaS3ZEYmpaaVNoQlZrRTlqN2hJZW1lempib1JRUGUyNVJyQ2hKVlZKeDEwWjVBNTlEd0ItRTJZcmJNT3c2eG5FdHhBc2k0WDNhUnphSF9mUEZxRE51X1Y1aVhsdnJGUzRoVHBmcDM5M2o1a0ZIM2JBajM0QUhsVC1DYmfSAZ4BQVVfeXFMT3ZyWF9sT3BGc2o5Q1VRQ1IyQm9Hb2FHbWh0SXVZRW13UU9ETkpFOXNkWEJza1dJRERQNGNnRUhHdHliOVdVaU5ZdUp3UEJIQ1hPbkhmWFBKOGxrZWFNVVlZSHFFeHpCUjJfQUlPVndMUks3MkxGaEZOZnpGcjdvSE9wcGVVS2h4eTJ1T0paeng5aXd0TVpOa2tqM3BjRWc?oc=5",
+      "source": "Última Hora",
+      "sourceDomain": null,
+      "pubDate": "Thu, 18 Jun 2026 07:00:00 GMT",
+      "category": "barrio"
+    },
+    {
+      "title": "Proyecto de ley busca potenciar desarrollo territorial en municipios de Presidente Hayes y Central",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fR0htTVN6SzFKdVh0bThCMlRvTEZ3bV9peVk4XzdTOF9xcjBTR2hBMU8tUWwyUG1RazdBSnBONnZyYVNHM3AwMnR6bmlVSjVjSXFxVTZqNkE3RTg?oc=5",
+      "source": "Cámara de Diputados",
+      "sourceDomain": null,
+      "pubDate": "Thu, 30 Apr 2026 07:00:00 GMT",
+      "category": "barrio"
+    },
+    {
+      "title": "Pronóstico meteorológico de Nanawa, Presidente-Hayes",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83bTZYQXZpb0NxbUx5ZVd4eXJBSDU1bWtUVndGTm1YblY0VmJwRjQxVFJMVmxJUEszVHQ0VHRURWJWYnhXWmtiTkZ2U2FhaFFQd1k5bXpEZU13ZTZJbzFPTTBVeEhHZ3lzOUxyRHh2S2N0bFBGLVZCcWxFVnRSUQ?oc=5",
+      "source": "MSN",
+      "sourceDomain": null,
+      "pubDate": "Thu, 05 Mar 2026 01:06:33 GMT",
+      "category": "barrio"
+    },
+    {
+      "title": "Presidente Hayes destaca el fortalecimiento de la educación y prevención contra las arbovirosis",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZUZHRm81WUtWdFJBSXZhU0luNmk0TFVIREl6YVA4bUREYWJnSlpXOG5yZVA1SVEyRE93VEZoZWtqekxNaU1xWTJKaUlRRzU3YTJ4UXcxaEd5M3BncmU2OHpwZkhCeWwxVTNsVHZJS1dNMDN2WEpVU2VzTmFaUXR3RlpzLWZ0ZzdvZXRwc1R2U3MzV2RXWW5zekItUFBEMWZpck8wUTJ3aDhRM3NmbXFiQzlsa081dFMwZDBDXzlSMGFMckhVclJ3SzV2N1ZiZ2tmczJDSw?oc=5",
+      "source": "Ministerio de Salud Publica y Bienestar Social",
+      "sourceDomain": null,
+      "pubDate": "Mon, 05 Jan 2026 08:00:00 GMT",
+      "category": "barrio"
+    },
+    {
+      "title": "Concejales declaran persona non grata a intendente de Nanawa tras denuncias de corrupción",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNGtFdlpmSlBuem5FNV9iSlR2aFRmVm1WQS0zRkxyRWRlWnhVUklYZUNfT204YWx3VHEteExEQlVQTERUcFZ3N2dKa1k0bEpWb2xnWEg1VjlMak9pcDZrVTloVzFvcTd1OENKTGxXSlVxVl8zQjh4OXhxc19EcTNMRHc0dEZ2cktWUWctS3RsUEhkTWVKYjZyNkswV28xOEx0MEtDR2t2SVFzZlFUY0dheWloNm4wdWPSAcQBQVVfeXFMT2ZrTENBeEZYdDFKUGIzZlNHQy00VlNDWjV5YnRWSHlJWGg0LV9BMkhMbDU0RnRoZm5UZWJIc1NISkg0aEVnQ0hGWjA4b01sZlJWd1dsMVdicXYtd3BtSVlEQ0V2ZUVRN2xyWlpLXzNDYTQzSlU4dVNtYnlBTmNSSXhRZkVlcDJ0a1VwN1JYejhBcmg4c2E0RkdtVGhfVm9pNng3ZG4zY3R2c0YxdEF6U19DNmxIdlY3cVRoRjAtRkRkOFZvZQ?oc=5",
+      "source": "Última Hora",
+      "sourceDomain": null,
+      "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT",
+      "category": "barrio"
+    },
+    {
+      "title": "Peña veta expropiación de finca a favor de la Essap en Nanawa",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNkhSM2tXUUZkMHJGU2xnbmNzTVlKUDJRZUdkanB0TURCOXkyUmdIV2RqOGw0SWtRQWVQQWx5LTBLNVlBRklKSzFzRTVCT21faWJFR09CN1NieFBtT19qSG95dHRnVnN6VjB0SDBBQTFRemJDWjJxVTJaaTJLTnhYT2k1N240cmU3ZjZseGNXdHR2M19uSnFQLWs3ZGlIdGdfYnMtVW9pWTE?oc=5",
+      "source": "ABC Color",
+      "sourceDomain": null,
+      "pubDate": "Sun, 02 Aug 2026 07:00:00 GMT",
+      "category": "barrio"
+    },
+    {
+      "title": "Otorgan a Nanawa más de G. 1.500 millones pese a denuncias y el intendente acusado se defiende",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM0ZrVlhMOXA0V3g2UUNhbFBCZ1pqcDJIOGNSUVFra2lFQ2c4czhBdVRPYWptSmZQelBpQ3N3RlFwazJSV2l3Z29EZUJnOFU4OExqa3NxdUU2X1k4NTFSbG83WGpjOXB5cF9wbWpnTEE1cm1XeGpFUHlpYzkzWG02X21pMFFTZVlfazVfYlNRbXJQdFNDWmMtY1JOOTZxWWtpMVRieUVtaE5SRlEzaW9DMWd2dlY1djZiMk1MQtIBygFBVV95cUxPbnJoTlNSUW1Gd2FUdmJsbkdlUExEYnpQSldxRmtoTjBGQlRtM0FoTUlBX2JPbGd2ZGhraWM1VkRyaEM4dlFBVjY3bDlFX2hnZUlVa3F2TF9sUzZjT2NHY3ZrTEI4TkVlWVFWRUtxMmZFaDVLSzA2em1fZ3kwQTVUOGJsSEVlNklTQ2lnNGhpWUx3aTl5ZHp1MEROTGZ0Rm02MmpDNkpXVF9Xekk1N2tqaFBkOGp3cFVGVjhWVE9NVlFJTVRRZmhLSnV3?oc=5",
+      "source": "Última Hora",
+      "sourceDomain": null,
+      "pubDate": "Fri, 21 Aug 2026 07:00:00 GMT",
+      "category": "barrio"
+    },
+    {
+      "title": "Humaitá apuesta al turismo: habilita cargador eléctrico gratuito y avanza en la recuperación de su patrimonio histórico",
+      "link": "https://www.abc.com.py/interior/2026/12/06/humaita-apuesta-al-turismo-habilita-cargador-electrico-gratuito-y-avanza-en-la-recuperacion-de-su-patrimonio-historico/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Sat, 05 Dec 2026 17:12:38 +0000",
+      "pubDate": "Sun, 06 Dec 2026 17:12:44 +0000",
       "category": "pais"
     },
     {
-      "title": "Tres juicios ponen en riesgo bienes y cuentas de la Municipalidad de Villa Florida",
-      "link": "https://www.abc.com.py/politica/2026/12/05/tres-juicios-ponen-en-riesgo-bienes-y-cuentas-de-la-municipalidad-de-villa-florida/",
-      "source": "abc.com.py",
-      "sourceDomain": "abc.com.py",
-      "pubDate": "Sat, 05 Dec 2026 16:45:14 +0000",
-      "category": "pais"
-    },
-    {
-      "title": "Concepción: fallece policía herido en 2009 por bomba del EPP",
-      "link": "https://www.abc.com.py/nacionales/2026/12/05/concepcion-fallece-policia-herido-en-2009-por-bomba-del-epp/",
-      "source": "abc.com.py",
-      "sourceDomain": "abc.com.py",
-      "pubDate": "Sat, 05 Dec 2026 16:02:21 +0000",
-      "category": "pais"
-    },
-    {
-      "title": "La Expo Pesebre de Areguá como destino turístico",
-      "link": "https://www.abc.com.py/nacionales/2026/12/05/la-expo-pesebre-de-aregua-como-destino-turistico/",
-      "source": "abc.com.py",
-      "sourceDomain": "abc.com.py",
-      "pubDate": "Sat, 05 Dec 2026 16:00:28 +0000",
-      "category": "pais"
-    },
-    {
-      "title": "El INDI brilla por su ausencia ante la llegada de más de 6.000 indígenas a Caacupé",
-      "link": "https://www.abc.com.py/nacionales/2026/12/05/el-indi-brilla-por-su-ausencia-ante-la-llegada-de-mas-de-6000-indigenas-a-caacupe/",
-      "source": "abc.com.py",
-      "sourceDomain": "abc.com.py",
-      "pubDate": "Sat, 05 Dec 2026 15:57:11 +0000",
-      "category": "pais"
-    },
-    {
-      "title": "¿Vas caminando a Caacupé? Estos tramos de la PY02 tienen nuevo alumbrado de la ANDE",
-      "link": "https://www.abc.com.py/economia/2026/12/05/vas-caminando-a-caacupe-estos-tramos-de-la-py02-tienen-nuevo-alumbrado-de-la-ande/",
-      "source": "abc.com.py",
-      "sourceDomain": "abc.com.py",
-      "pubDate": "Sat, 05 Dec 2026 15:55:50 +0000",
-      "category": "pais"
-    },
-    {
-      "title": "Carnaval Encarnaceno: preparan una nueva edición de la gran fiesta para el verano de 2027",
-      "link": "https://www.abc.com.py/viajes/2026/12/05/carnaval-encarnaceno-preparan-una-nueva-edicion-de-la-gran-fiesta-para-el-verano-de-2027/",
-      "source": "abc.com.py",
-      "sourceDomain": "abc.com.py",
-      "pubDate": "Sat, 05 Dec 2026 15:50:21 +0000",
-      "category": "pais"
-    },
-    {
-      "title": "¿Cuánto cuesta peregrinar a Caacupé? Pasajes, comidas y recuerdos para todos los bolsillos",
-      "link": "https://www.abc.com.py/nacionales/2026/12/05/cuanto-cuesta-peregrinar-a-caacupe-pasajes-comidas-y-recuerdos-para-todos-los-bolsillos/",
-      "source": "abc.com.py",
-      "sourceDomain": "abc.com.py",
-      "pubDate": "Sat, 05 Dec 2026 15:48:49 +0000",
-      "category": "pais"
-    },
-    {
-      "title": "Ho’a otro fans “crackero” del clan Rotela",
-      "link": "https://www.popular.com.py/2026/12/05/hoa-otro-fans-crackero-del-clan-rotela/",
+      "title": "¡Pipino Cuevas ya tiene fecha para buscar ganar el reality de canto!",
+      "link": "https://www.popular.com.py/2026/12/06/pipino-cuevas-ya-tiene-fecha-para-buscar-ganar-el-reality-de-canto/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Sat, 05 Dec 2026 12:54:36 +0000",
+      "pubDate": "Sun, 06 Dec 2026 17:02:23 +0000",
       "category": "pais"
     },
     {
-      "title": "¡Ya están los números de la suerte!",
-      "link": "https://www.popular.com.py/2026/12/04/ya-estan-los-numeros-de-la-suerte/",
-      "source": "Popular",
-      "sourceDomain": "popular.com.py",
-      "pubDate": "Sat, 05 Dec 2026 00:19:36 +0000",
+      "title": "Presidentes del Mercosur apoyan a Paraguay tras la destitución de Santiago Peña ",
+      "link": "https://www.abc.com.py/politica/2026/12/06/presidentes-del-mercosur-apoyan-a-paraguay-tras-la-destitucion-de-santiago-pena/",
+      "source": "abc.com.py",
+      "sourceDomain": "abc.com.py",
+      "pubDate": "Sun, 06 Dec 2026 17:01:56 +0000",
       "category": "pais"
     },
     {
-      "title": "Ho’a ha’eñoite  puerta del confesionario y causó gran susto",
-      "link": "https://www.popular.com.py/2026/12/04/hoa-haenoite-puerta-del-confesionario-y-causo-gran-susto/",
-      "source": "Popular",
-      "sourceDomain": "popular.com.py",
-      "pubDate": "Sat, 05 Dec 2026 00:19:04 +0000",
+      "title": "Crisis financiera: Caacupé, lejos de los tres millones de peregrinos",
+      "link": "https://www.abc.com.py/nacionales/2026/12/06/crisis-financiera-caacupe-lejos-de-los-tres-millones-de-peregrinos/",
+      "source": "abc.com.py",
+      "sourceDomain": "abc.com.py",
+      "pubDate": "Sun, 06 Dec 2026 16:54:03 +0000",
       "category": "pais"
     },
     {
-      "title": "(VIDEO) Un tavyrón atacó al actor de Los Vengadores durante una entrevista",
-      "link": "https://www.popular.com.py/2026/12/04/video-un-tavyron-ataco-al-actor-de-los-vengadores-durante-una-entrevista/",
-      "source": "Popular",
-      "sourceDomain": "popular.com.py",
-      "pubDate": "Fri, 04 Dec 2026 23:05:57 +0000",
+      "title": "Caacupé: peregrinos llegan para agradecer los milagros y renovar la esperanza",
+      "link": "https://www.abc.com.py/nacionales/2026/12/06/caacupe-peregrinos-llegan-para-agradecer-los-milagros-y-renovar-la-esperanza/",
+      "source": "abc.com.py",
+      "sourceDomain": "abc.com.py",
+      "pubDate": "Sun, 06 Dec 2026 16:53:23 +0000",
       "category": "pais"
     },
     {
-      "title": "Se vistió de mujer, robó a su concuñado y fue pillado después de purear en Tiktok",
-      "link": "https://www.popular.com.py/2026/12/04/se-vistio-de-mujer-robo-a-su-concunado-y-fue-pillado-despues-de-purear-en-tiktok/",
-      "source": "Popular",
-      "sourceDomain": "popular.com.py",
-      "pubDate": "Fri, 04 Dec 2026 22:43:49 +0000",
+      "title": "Tras serie de asaltos y robos destituyen al director de Policía del departamento de Itapúa",
+      "link": "https://www.abc.com.py/policiales/2026/12/06/tras-serie-de-asaltos-y-robos-destituyen-al-director-de-policia-del-departamento-de-itapua/",
+      "source": "abc.com.py",
+      "sourceDomain": "abc.com.py",
+      "pubDate": "Sun, 06 Dec 2026 16:51:47 +0000",
       "category": "pais"
     },
     {
-      "title": "Lula se mostró con Alliana y se comprometió a apoyar la devolución del cañón “El Cristiano”",
-      "link": "https://www.popular.com.py/2026/12/04/lula-se-mostro-con-alliana-y-se-comprometio-a-apoyar-la-devolucion-del-canon-el-cristiano/",
-      "source": "Popular",
-      "sourceDomain": "popular.com.py",
-      "pubDate": "Fri, 04 Dec 2026 21:31:47 +0000",
+      "title": "Caacupé: intendente pide presupuesto propio y apunta a operativo récord en este año",
+      "link": "https://www.abc.com.py/nacionales/2026/12/06/caacupe-intendente-pide-presupuesto-propio-y-apunta-a-operativo-record-en-este-ano/",
+      "source": "abc.com.py",
+      "sourceDomain": "abc.com.py",
+      "pubDate": "Sun, 06 Dec 2026 16:46:42 +0000",
       "category": "pais"
     },
     {
-      "title": "Atendé el tratamiento que hace Cecilio “para recuperar el ritmo”",
-      "link": "https://www.popular.com.py/2026/12/04/atende-el-tratamiento-que-hace-cecilio-para-recuperar-el-ritmo/",
+      "title": "PLRA advierte a Alliana y Cartes que no negocien Itaipú a espaldas de la ciudadanía",
+      "link": "https://www.abc.com.py/politica/2026/12/06/plra-advierte-a-alliana-y-cartes-que-no-negocien-itaipu-a-espaldas-de-la-ciudadania/",
+      "source": "abc.com.py",
+      "sourceDomain": "abc.com.py",
+      "pubDate": "Sun, 06 Dec 2026 16:21:26 +0000",
+      "category": "pais"
+    },
+    {
+      "title": "Itacuá 2026: qué dice el pronóstico para el 8 de diciembre en Encarnación y cuáles son las recomendaciones",
+      "link": "https://www.abc.com.py/clima/2026/12/06/itacua-2026-que-dice-el-pronostico-para-el-8-de-diciembre-en-encarnacion-y-cuales-son-las-recomendaciones/",
+      "source": "abc.com.py",
+      "sourceDomain": "abc.com.py",
+      "pubDate": "Sun, 06 Dec 2026 16:12:33 +0000",
+      "category": "pais"
+    },
+    {
+      "title": "(GALERÍA) ¡La exmodelo Claudia Galanti sorprendió en una fecha especial a niños con cáncer!",
+      "link": "https://www.popular.com.py/2026/12/06/galeria-la-exmodelo-claudia-galanti-sorprendio-en-una-fecha-especial-a-ninos-con-cancer/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Fri, 04 Dec 2026 20:52:16 +0000",
+      "pubDate": "Sun, 06 Dec 2026 16:12:14 +0000",
+      "category": "pais"
+    },
+    {
+      "title": "(GALERÍA) ¡Maurício posó onda modelo y dijo que inspira con su facha!",
+      "link": "https://www.popular.com.py/2026/12/06/galeria-mauricio-poso-onda-modelo-y-dijo-que-inspira-con-su-facha/",
+      "source": "Popular",
+      "sourceDomain": "popular.com.py",
+      "pubDate": "Sun, 06 Dec 2026 15:01:16 +0000",
+      "category": "pais"
+    },
+    {
+      "title": "¡Salvador Cabañas visitó en la cárcel al tipo que le disparó!",
+      "link": "https://www.popular.com.py/2026/12/06/salvador-cabanas-visito-en-la-carcel-al-tipo-que-le-disparo-y-le-perdono/",
+      "source": "Popular",
+      "sourceDomain": "popular.com.py",
+      "pubDate": "Sun, 06 Dec 2026 14:04:37 +0000",
+      "category": "pais"
+    },
+    {
+      "title": "Seguridad en Caacupé: Integran el Centro de Mando Unificado",
+      "link": "https://www.popular.com.py/2026/12/06/seguridad-en-caacupe-integran-el-centro-de-mando-unificado/",
+      "source": "Popular",
+      "sourceDomain": "popular.com.py",
+      "pubDate": "Sun, 06 Dec 2026 13:40:42 +0000",
+      "category": "pais"
+    },
+    {
+      "title": "Ni la lluvia atajó la fe hacia Tupãsy en el último día de novena",
+      "link": "https://www.popular.com.py/2026/12/06/ni-la-lluvia-atajo-la-fe-hacia-tupasy-en-el-ultimo-dia-de-novena/",
+      "source": "Popular",
+      "sourceDomain": "popular.com.py",
+      "pubDate": "Sun, 06 Dec 2026 13:08:03 +0000",
+      "category": "pais"
+    },
+    {
+      "title": "¡Paraguayita competirá en famoso reality por un premio multimillonario!",
+      "link": "https://www.popular.com.py/2026/12/06/paraguayita-competira-en-famoso-reality-por-un-premio-multimillonario/",
+      "source": "Popular",
+      "sourceDomain": "popular.com.py",
+      "pubDate": "Sun, 06 Dec 2026 13:00:34 +0000",
+      "category": "pais"
+    },
+    {
+      "title": "(VIDEO) ¡Bajón! Ni a los premios quedó nuestra Miss Charm",
+      "link": "https://www.popular.com.py/2026/12/06/video-bajon-ni-a-los-premios-quedo-nuestra-miss-charm/",
+      "source": "Popular",
+      "sourceDomain": "popular.com.py",
+      "pubDate": "Sun, 06 Dec 2026 12:10:42 +0000",
       "category": "pais"
     },
     {

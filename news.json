@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T02:06:51.430Z",
+  "generatedAt": "2026-12-12T01:58:27.649Z",
   "localFeedUrl": "https://news.google.com/rss/search?q=(%22Nanawa%22%20%22Presidente%20Hayes%22%20OR%20%22Nueva%20Asunci%C3%B3n%22%20%22Presidente%20Hayes%22)%20after%3A2026-01-01&hl=es-419&gl=PY&ceid=PY:es-419",
   "paisSources": [
     "abc.com.py",
@@ -9,11 +9,51 @@
   ],
   "items": [
     {
+      "title": "Concejales declaran persona non grata a intendente de Nanawa tras denuncias de corrupción",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNGtFdlpmSlBuem5FNV9iSlR2aFRmVm1WQS0zRkxyRWRlWnhVUklYZUNfT204YWx3VHEteExEQlVQTERUcFZ3N2dKa1k0bEpWb2xnWEg1VjlMak9pcDZrVTloVzFvcTd1OENKTGxXSlVxVl8zQjh4OXhxc19EcTNMRHc0dEZ2cktWUWctS3RsUEhkTWVKYjZyNkswV28xOEx0MEtDR2t2SVFzZlFUY0dheWloNm4wdWPSAcQBQVVfeXFMT2ZrTENBeEZYdDFKUGIzZlNHQy00VlNDWjV5YnRWSHlJWGg0LV9BMkhMbDU0RnRoZm5UZWJIc1NISkg0aEVnQ0hGWjA4b01sZlJWd1dsMVdicXYtd3BtSVlEQ0V2ZUVRN2xyWlpLXzNDYTQzSlU4dVNtYnlBTmNSSXhRZkVlcDJ0a1VwN1JYejhBcmg4c2E0RkdtVGhfVm9pNng3ZG4zY3R2c0YxdEF6U19DNmxIdlY3cVRoRjAtRkRkOFZvZQ?oc=5",
+      "source": "Última Hora",
+      "sourceDomain": null,
+      "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT",
+      "category": "barrio"
+    },
+    {
+      "title": "Feudo de Bachi: A las puertas de las elecciones, apuran manejo político en Nueva Asunción y Nanawa",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY3pHWXZYRzFHRjhmeWh1MlhkTUdBRTFTcGN4WHdicS1JTV9vSldyaFhTY25PUHBCSXBlanJVdTNWOGVPMERzMVZQS3FPM1hlYlRtYnFhTmtJU1NJRFZjUDV3UEVtOWp5Z1NkVHFVeUwwUVJ0TWRXRURobGNXckloaGhueGdCeFhuUlV4UHVScmdaaDRjLTV3Z0F0aHhQRG15XzZDOGY1T3ZJWlRyODRzV052ZVZQV1NqUnVzU2ozLXBBMC1Mb0drWnU2UXFuZTdJdTJ1ZldBaw?oc=5",
+      "source": "ABC Color",
+      "sourceDomain": null,
+      "pubDate": "Sat, 05 Sep 2026 07:00:00 GMT",
+      "category": "barrio"
+    },
+    {
       "title": "Presidente Hayes conoció a los campeones del portal del chaco",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS2s2X0h6UkV1ODVGRFhCR0czbVBsLWhaa1czMlZ0RHlfZXJ4cFJSY0J0OEprdF9YMnNTTXVWZ1F4dWVGS19sZWVCY3lPNHFHWlZhU0JtbnY2V0QzSU54TWt6Zko5QWgxV3lJUzhNRjNqWmUtQlJOWTl0Y3pKOFJhTEZfUkdFUlFKRzhCdjNn?oc=5",
       "source": "Secretaria Nacional de Deportes – SND",
       "sourceDomain": null,
       "pubDate": "Fri, 03 Jul 2026 07:00:00 GMT",
+      "category": "barrio"
+    },
+    {
+      "title": "Buscan flexibilizar horario de portón sobre pasarela entre Clorinda y Nanawa",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUjFPNm5WRkdNdGdPTHE5X19sS1RYcm5EeFNVUDB5bVd4N1g4LUVzYkthaDJkVE8xQ3dZTjk3c0Z2UHRxcmk4YWVRZWFadGQ1OTJKcWpPZVFyOXcwZUpJaUFnaHozLVRrZm15X09ET2t5b1FPLVY2ME5UeGI5M0lFSmU0VC1xRFB3Um42SmNCRVJPUXpRcThETXJhR0NKY0FlZzY5NFU1MjdKR0ZxUUt4N1hDbXBEVVk?oc=5",
+      "source": "Más Encarnación",
+      "sourceDomain": null,
+      "pubDate": "Sat, 29 Aug 2026 07:00:00 GMT",
+      "category": "barrio"
+    },
+    {
+      "title": "Nanawa: Hallan camioneta similar a usada en crimen de Eusebio Ayala",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb2JZbnU0a1dUbGstRmJsM1JHUlQ3cUFPY1lXbEExakJkVnozSTlNSUJ1bmw2U3p4WEgxU2k4OTU0LTJqNGpsVDR2eG1zTlVIMmpiLUw3M000bzYwNFZ4ekVVZ0JESlJ5bGxJV2hsVEZHUk5ELUNyWFhtUV9Yc1pwNTRic0xVTUF3QnpYRWZOcndLNk1mTHJwZVljb1VrSkRQN2l5RzVBNllSMWgxd0E?oc=5",
+      "source": "NPY",
+      "sourceDomain": null,
+      "pubDate": "Fri, 02 Oct 2026 07:00:00 GMT",
+      "category": "barrio"
+    },
+    {
+      "title": "Nanawa: intendente oculta datos y retiene salarios porque tiene respaldo de Bachi, denuncian concejales",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNEpHbnYzbzVtMFVtTG1fSTVrYUlEZEYxLTBocHItSmxJME1BNVBOU2cyV3pMbElxazNWTE9TVVdmeThVclhZRVFzck50SE9ILVczVmsyZzgzN2Nob0dvaDBRYnhmTE1oZnc2aTJRWnZLVkxwWGx0bUNELUYwdU80NHRUaFotMnpiQjFuQVMwX0hYMkRJNGgycWppaWNHTkdnY1Z0aGxYMXRxYWljRmlfTjBNSmdKLWJma2VTNUlPOGJxQ1NWa1ZwejNSTUg3bk9IdVVFMzg0b3FUMU11OUE?oc=5",
+      "source": "ABC Color",
+      "sourceDomain": null,
+      "pubDate": "Fri, 21 Aug 2026 07:00:00 GMT",
       "category": "barrio"
     },
     {
@@ -33,27 +73,19 @@
       "category": "barrio"
     },
     {
-      "title": "Feudo de Bachi: A las puertas de las elecciones, apuran manejo político en Nueva Asunción y Nanawa",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY3pHWXZYRzFHRjhmeWh1MlhkTUdBRTFTcGN4WHdicS1JTV9vSldyaFhTY25PUHBCSXBlanJVdTNWOGVPMERzMVZQS3FPM1hlYlRtYnFhTmtJU1NJRFZjUDV3UEVtOWp5Z1NkVHFVeUwwUVJ0TWRXRURobGNXckloaGhueGdCeFhuUlV4UHVScmdaaDRjLTV3Z0F0aHhQRG15XzZDOGY1T3ZJWlRyODRzV052ZVZQV1NqUnVzU2ozLXBBMC1Mb0drWnU2UXFuZTdJdTJ1ZldBaw?oc=5",
+      "title": "Senado rechaza veto de Peña y se ratifica en expropiación de un inmueble para la Essap en Nanawa",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdzAyTEwtZE92bEFadnN6NVdxblFTRmxEX2FFRnEwb1NRMVJvQ29lV2I5V2hLQkw1bTFFd0VjTGMtMXhtNk5FUUNXZWVpY0RyX2pxVnl2eUFwcVlJTDBuRHVvb1pJeTcyekFiZE00aEdVQW50RXFPaXhlTlhvR3RkTTJnQzdPblZ2YXVCNVVobmR5Tmp1Y3p6UldPdEtLMUgwd2RzOHpPUnNtT0hJaHJxSkZfLUFNb3ItWTFwM0xVWERkdGppcW1mWmdPNDlldWx6Zm5PSGhHUQ?oc=5",
       "source": "ABC Color",
       "sourceDomain": null,
-      "pubDate": "Sat, 05 Sep 2026 07:00:00 GMT",
+      "pubDate": "Tue, 29 Sep 2026 07:00:00 GMT",
       "category": "barrio"
     },
     {
-      "title": "Concejales declaran persona non grata a intendente de Nanawa tras denuncias de corrupción",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNGtFdlpmSlBuem5FNV9iSlR2aFRmVm1WQS0zRkxyRWRlWnhVUklYZUNfT204YWx3VHEteExEQlVQTERUcFZ3N2dKa1k0bEpWb2xnWEg1VjlMak9pcDZrVTloVzFvcTd1OENKTGxXSlVxVl8zQjh4OXhxc19EcTNMRHc0dEZ2cktWUWctS3RsUEhkTWVKYjZyNkswV28xOEx0MEtDR2t2SVFzZlFUY0dheWloNm4wdWPSAcQBQVVfeXFMT2ZrTENBeEZYdDFKUGIzZlNHQy00VlNDWjV5YnRWSHlJWGg0LV9BMkhMbDU0RnRoZm5UZWJIc1NISkg0aEVnQ0hGWjA4b01sZlJWd1dsMVdicXYtd3BtSVlEQ0V2ZUVRN2xyWlpLXzNDYTQzSlU4dVNtYnlBTmNSSXhRZkVlcDJ0a1VwN1JYejhBcmg4c2E0RkdtVGhfVm9pNng3ZG4zY3R2c0YxdEF6U19DNmxIdlY3cVRoRjAtRkRkOFZvZQ?oc=5",
+      "title": "Otorgan a Nanawa más de G. 1.500 millones pese a denuncias y el intendente acusado se defiende",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM0ZrVlhMOXA0V3g2UUNhbFBCZ1pqcDJIOGNSUVFra2lFQ2c4czhBdVRPYWptSmZQelBpQ3N3RlFwazJSV2l3Z29EZUJnOFU4OExqa3NxdUU2X1k4NTFSbG83WGpjOXB5cF9wbWpnTEE1cm1XeGpFUHlpYzkzWG02X21pMFFTZVlfazVfYlNRbXJQdFNDWmMtY1JOOTZxWWtpMVRieUVtaE5SRlEzaW9DMWd2dlY1djZiMk1MQtIBygFBVV95cUxPbnJoTlNSUW1Gd2FUdmJsbkdlUExEYnpQSldxRmtoTjBGQlRtM0FoTUlBX2JPbGd2ZGhraWM1VkRyaEM4dlFBVjY3bDlFX2hnZUlVa3F2TF9sUzZjT2NHY3ZrTEI4TkVlWVFWRUtxMmZFaDVLSzA2em1fZ3kwQTVUOGJsSEVlNklTQ2lnNGhpWUx3aTl5ZHp1MEROTGZ0Rm02MmpDNkpXVF9Xekk1N2tqaFBkOGp3cFVGVjhWVE9NVlFJTVRRZmhLSnV3?oc=5",
       "source": "Última Hora",
       "sourceDomain": null,
-      "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT",
-      "category": "barrio"
-    },
-    {
-      "title": "Buscan flexibilizar horario de portón sobre pasarela entre Clorinda y Nanawa",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUjFPNm5WRkdNdGdPTHE5X19sS1RYcm5EeFNVUDB5bVd4N1g4LUVzYkthaDJkVE8xQ3dZTjk3c0Z2UHRxcmk4YWVRZWFadGQ1OTJKcWpPZVFyOXcwZUpJaUFnaHozLVRrZm15X09ET2t5b1FPLVY2ME5UeGI5M0lFSmU0VC1xRFB3Um42SmNCRVJPUXpRcThETXJhR0NKY0FlZzY5NFU1MjdKR0ZxUUt4N1hDbXBEVVk?oc=5",
-      "source": "Más Encarnación",
-      "sourceDomain": null,
-      "pubDate": "Sat, 29 Aug 2026 07:00:00 GMT",
+      "pubDate": "Fri, 21 Aug 2026 07:00:00 GMT",
       "category": "barrio"
     },
     {
@@ -65,14 +97,6 @@
       "category": "barrio"
     },
     {
-      "title": "Nanawa: Hallan camioneta similar a usada en crimen de Eusebio Ayala",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb2JZbnU0a1dUbGstRmJsM1JHUlQ3cUFPY1lXbEExakJkVnozSTlNSUJ1bmw2U3p4WEgxU2k4OTU0LTJqNGpsVDR2eG1zTlVIMmpiLUw3M000bzYwNFZ4ekVVZ0JESlJ5bGxJV2hsVEZHUk5ELUNyWFhtUV9Yc1pwNTRic0xVTUF3QnpYRWZOcndLNk1mTHJwZVljb1VrSkRQN2l5RzVBNllSMWgxd0E?oc=5",
-      "source": "NPY",
-      "sourceDomain": null,
-      "pubDate": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "category": "barrio"
-    },
-    {
       "title": "Presidente Hayes destaca el fortalecimiento de la educación y prevención contra las arbovirosis",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZUZHRm81WUtWdFJBSXZhU0luNmk0TFVIREl6YVA4bUREYWJnSlpXOG5yZVA1SVEyRE93VEZoZWtqekxNaU1xWTJKaUlRRzU3YTJ4UXcxaEd5M3BncmU2OHpwZkhCeWwxVTNsVHZJS1dNMDN2WEpVU2VzTmFaUXR3RlpzLWZ0ZzdvZXRwc1R2U3MzV2RXWW5zekItUFBEMWZpck8wUTJ3aDhRM3NmbXFiQzlsa081dFMwZDBDXzlSMGFMckhVclJ3SzV2N1ZiZ2tmczJDSw?oc=5",
       "source": "Ministerio de Salud Publica y Bienestar Social",
@@ -81,155 +105,131 @@
       "category": "barrio"
     },
     {
-      "title": "No hay respuestas a denuncias contra el intendente de Nanawa",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ0FaT1VvdWlpbnktbXNaS3ZEYmpaaVNoQlZrRTlqN2hJZW1lempib1JRUGUyNVJyQ2hKVlZKeDEwWjVBNTlEd0ItRTJZcmJNT3c2eG5FdHhBc2k0WDNhUnphSF9mUEZxRE51X1Y1aVhsdnJGUzRoVHBmcDM5M2o1a0ZIM2JBajM0QUhsVC1DYmfSAZ4BQVVfeXFMT3ZyWF9sT3BGc2o5Q1VRQ1IyQm9Hb2FHbWh0SXVZRW13UU9ETkpFOXNkWEJza1dJRERQNGNnRUhHdHliOVdVaU5ZdUp3UEJIQ1hPbkhmWFBKOGxrZWFNVVlZSHFFeHpCUjJfQUlPVndMUks3MkxGaEZOZnpGcjdvSE9wcGVVS2h4eTJ1T0paeng5aXd0TVpOa2tqM3BjRWc?oc=5",
-      "source": "Última Hora",
-      "sourceDomain": null,
-      "pubDate": "Thu, 18 Jun 2026 07:00:00 GMT",
-      "category": "barrio"
-    },
-    {
-      "title": "Nanawa: intendente oculta datos y retiene salarios porque tiene respaldo de Bachi, denuncian concejales",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNEpHbnYzbzVtMFVtTG1fSTVrYUlEZEYxLTBocHItSmxJME1BNVBOU2cyV3pMbElxazNWTE9TVVdmeThVclhZRVFzck50SE9ILVczVmsyZzgzN2Nob0dvaDBRYnhmTE1oZnc2aTJRWnZLVkxwWGx0bUNELUYwdU80NHRUaFotMnpiQjFuQVMwX0hYMkRJNGgycWppaWNHTkdnY1Z0aGxYMXRxYWljRmlfTjBNSmdKLWJma2VTNUlPOGJxQ1NWa1ZwejNSTUg3bk9IdVVFMzg0b3FUMU11OUE?oc=5",
-      "source": "ABC Color",
-      "sourceDomain": null,
-      "pubDate": "Fri, 21 Aug 2026 07:00:00 GMT",
-      "category": "barrio"
-    },
-    {
-      "title": "Concejales sin salario: en varios distritos los intendentes retienen los pagos a ediles críticos",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUVFzNnJVVlFRc1gxcWJqT1hoM01McFIwaGhQMHdVMjkxVVFDaG16UVZjc2Fqd1B5UEMyaWRCV1Rxa3dHa0pBNTQ3Y3d6a3hSLTZ5ZjJaQ2dTRUNlb2NEQUJzU1NCM0RHX0MwbXBPQ1ZtLVc2SzZvMF9JN1VsWG5KT1ptV0FlWEppdlRGOXo3UmthVUVoMGdyX2VOaU5JN3ctVFlFX1VGeUk5VU1PaW12SzNmcE1CbDdtdUhFNHFtV2pXLWE3T05xLXFHdk84NjJzU0EwYTFR?oc=5",
-      "source": "ABC Color",
-      "sourceDomain": null,
-      "pubDate": "Fri, 23 Oct 2026 07:00:00 GMT",
-      "category": "barrio"
-    },
-    {
-      "title": "Casi 140.000 hogares y comercios siguen sin luz, pese al 75% de reposición que anuncia la ANDE",
-      "link": "https://www.abc.com.py/nacionales/2026/12/10/casi-140000-hogares-y-comercios-siguen-sin-luz-pese-al-75-de-reposicion-que-anuncia-la-ande/",
+      "title": "Corte habilita salas de contingencia para jueces afectados por el temporal",
+      "link": "https://www.abc.com.py/nacionales/2026/12/11/corte-habilita-salas-de-contingencia-para-jueces-afectados-por-el-temporal/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Fri, 11 Dec 2026 01:42:59 +0000",
+      "pubDate": "Sat, 12 Dec 2026 01:47:38 +0000",
       "category": "pais"
     },
     {
-      "title": "Pedro Alliana: su agenda oficial para el día 11 de diciembre",
-      "link": "https://www.abc.com.py/politica/2026/12/10/pedro-alliana-su-agenda-oficial-para-el-dia-11-de-diciembre/",
+      "title": "Telefónicas resarcirán a usuarios por días sin servicio tras temporal",
+      "link": "https://www.abc.com.py/nacionales/2026/12/11/telefonicas-resarciran-a-usuarios-por-dias-sin-servicio-tras-temporal/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Fri, 11 Dec 2026 01:13:03 +0000",
+      "pubDate": "Sat, 12 Dec 2026 01:41:46 +0000",
       "category": "pais"
     },
     {
-      "title": "Teletón 2026 arranca este viernes con 28 horas de solidaridad",
-      "link": "https://www.abc.com.py/nacionales/2026/12/10/teleton-2026-arranca-este-viernes-con-28-horas-de-solidaridad/",
+      "title": "Intendentes de Lambaré y Fernando de la Mora: “Estuvimos solos” tras el temporal; militares y ANDE llegaron días después",
+      "link": "https://www.abc.com.py/nacionales/2026/12/11/intendentes-de-lambare-y-fernando-de-la-mora-estuvimos-solos-tras-el-temporal-militares-y-ande-llegaron-dias-despues/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Fri, 11 Dec 2026 00:57:49 +0000",
+      "pubDate": "Sat, 12 Dec 2026 01:39:41 +0000",
       "category": "pais"
     },
     {
-      "title": "Calculadora de aguinaldo: verificá cuánto tenés que cobrar",
-      "link": "https://www.abc.com.py/economia/2026/12/10/calculadora-de-aguinaldo-verifica-cuanto-tenes-que-cobrar/",
+      "title": "Temporal: telefónicas anuncian bonificaciones “oportunamente”, mientras siguen caídos los servicios",
+      "link": "https://www.abc.com.py/nacionales/2026/12/11/temporal-telefonicas-anuncian-bonificaciones-oportunamente-mientras-siguen-caidos-los-servicios/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Fri, 11 Dec 2026 00:42:57 +0000",
+      "pubDate": "Sat, 12 Dec 2026 01:14:20 +0000",
       "category": "pais"
     },
     {
-      "title": "Papa León XIV está “profundamente conmovido” por el temporal en Paraguay, según una carta",
-      "link": "https://www.abc.com.py/nacionales/2026/12/10/papa-leon-xiv-esta-profundamente-conmovido-por-el-temporal-en-paraguay-segun-una-carta/",
+      "title": "Empezó Teletón 2026: maratón suma ayuda a damnificados y busca seguir con rehabilitación de niños",
+      "link": "https://www.abc.com.py/nacionales/2026/12/11/empezo-teleton-2026-maraton-suma-ayuda-a-damnificados-y-busca-seguir-con-rehabilitacion-de-ninos/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Fri, 11 Dec 2026 00:17:05 +0000",
+      "pubDate": "Sat, 12 Dec 2026 00:27:18 +0000",
       "category": "pais"
     },
     {
-      "title": "Alliana ordenó que la ANDE que traiga cuadrillas del interior para apurar la reposición de energía",
-      "link": "https://www.popular.com.py/2026/12/10/alliana-ordeno-que-la-ande-que-traiga-cuadrillas-del-interior-para-apurar-la-reposicion-de-energia/",
-      "source": "Popular",
-      "sourceDomain": "popular.com.py",
-      "pubDate": "Thu, 10 Dec 2026 23:52:11 +0000",
-      "category": "pais"
-    },
-    {
-      "title": "¡Mala noticia para Derlis González!",
-      "link": "https://www.popular.com.py/2026/12/10/mala-noticia-para-derlis-gonzalez/",
-      "source": "Popular",
-      "sourceDomain": "popular.com.py",
-      "pubDate": "Thu, 10 Dec 2026 23:45:32 +0000",
-      "category": "pais"
-    },
-    {
-      "title": "Sin luz, sin agua y sin señal: Alliana pide disculpas y suma cuadrillas de la ANDE en Asunción y Central",
-      "link": "https://www.abc.com.py/nacionales/2026/12/10/sin-luz-sin-agua-y-sin-senal-alliana-pide-disculpas-y-suma-cuadrillas-de-la-ande-en-asuncion-y-central/",
+      "title": "Video: Hombre fue arrastrado por un fuerte raudal en Asunción",
+      "link": "https://www.abc.com.py/nacionales/2026/12/11/video-hombre-fue-arrastrado-por-un-fuerte-raudal-en-asuncion/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Thu, 10 Dec 2026 23:45:19 +0000",
+      "pubDate": "Sat, 12 Dec 2026 00:24:02 +0000",
       "category": "pais"
     },
     {
-      "title": "Prensa internacional destacó el fuerte temporal, apagón y el colapso de servicios en Paraguay",
-      "link": "https://www.abc.com.py/nacionales/2026/12/10/prensa-internacional-destaco-el-fuerte-temporal-apagon-y-el-colapso-de-servicios-en-paraguay/",
+      "title": "Gobierno anuncia ayuda crediticia para auxiliar a mipymes",
+      "link": "https://www.abc.com.py/economia/2026/12/11/gobierno-anuncia-ayuda-crediticia-para-auxiliar-a-mipymes/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Thu, 10 Dec 2026 23:41:26 +0000",
+      "pubDate": "Sat, 12 Dec 2026 00:08:50 +0000",
       "category": "pais"
     },
     {
-      "title": "¡Ma’éna! Dos perritos fueron electrocutados por cables sueltos en Fernando de la Mora",
-      "link": "https://www.popular.com.py/2026/12/10/maena-dos-perritos-fueron-electrocutados-por-cables-sueltos-en-fernando-de-la-mora/",
+      "title": "Preparan G. 10.000 millones en créditos para mipymes afectadas",
+      "link": "https://www.popular.com.py/2026/12/11/preparan-g-10-000-millones-en-creditos-para-mipymes-afectadas/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Thu, 10 Dec 2026 23:40:22 +0000",
+      "pubDate": "Fri, 11 Dec 2026 23:45:50 +0000",
       "category": "pais"
     },
     {
-      "title": "¡Atendé qué zonas están bajo alerta esta noche!",
-      "link": "https://www.popular.com.py/2026/12/10/atende-que-zonas-estan-bajo-alerta-esta-noche/",
-      "source": "Popular",
-      "sourceDomain": "popular.com.py",
-      "pubDate": "Thu, 10 Dec 2026 23:17:44 +0000",
-      "category": "pais"
-    },
-    {
-      "title": "Intendente de Villa Elisa clama a la ANDE por reposición de electricidad en aguateras",
-      "link": "https://www.abc.com.py/nacionales/2026/12/10/intendente-de-villa-elisa-clama-a-la-ande-por-reposicion-de-electricidad-en-aguateras/",
+      "title": "ANDE pide disculpas y admite que se equivocó en el plazo de reposición; aún hay 110.000 clientes sin luz",
+      "link": "https://www.abc.com.py/nacionales/2026/12/11/ande-pide-disculpas-y-admite-que-se-equivoco-en-el-plazo-de-reposicion-aun-hay-110000-clientes-sin-luz/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Thu, 10 Dec 2026 23:14:34 +0000",
+      "pubDate": "Fri, 11 Dec 2026 23:30:46 +0000",
       "category": "pais"
     },
     {
-      "title": "“El mayor talento de este equipo es la humildad”",
-      "link": "https://www.popular.com.py/2026/12/10/el-mayor-talento-de-este-equipo-es-la-humildad/",
+      "title": "OCN Interpol lanza Red IDENTITAS en Argentina",
+      "link": "https://www.popular.com.py/2026/12/11/ocn-interpol-lanza-red-identitas-en-argentina/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Thu, 10 Dec 2026 22:35:25 +0000",
+      "pubDate": "Fri, 11 Dec 2026 23:01:15 +0000",
       "category": "pais"
     },
     {
-      "title": "Los péndex de la sub 20 se descuerean a full en Ypané",
-      "link": "https://www.popular.com.py/2026/12/10/los-pendex-de-la-sub-20-se-descuerean-a-full-en-ypane/",
+      "title": "Colectivo que venía de La Plata a Villarrica se accidentó en ruta argentina",
+      "link": "https://www.popular.com.py/2026/12/11/colectivo-que-venia-de-la-plata-a-villarrica-se-accidento-en-ruta-argentina/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Thu, 10 Dec 2026 22:27:35 +0000",
+      "pubDate": "Fri, 11 Dec 2026 23:00:20 +0000",
       "category": "pais"
     },
     {
-      "title": "Los campeones visitaron a la Virgen de Caacupé",
-      "link": "https://www.popular.com.py/2026/12/10/los-campeones-visitaron-a-la-virgen-de-caacupe/",
+      "title": "Gobierno anunció que ya asistió a 30 mil damnificados por el terrible temporal",
+      "link": "https://www.popular.com.py/2026/12/11/gobierno-anuncio-que-ya-asistio-a-30-mil-damnificados-por-el-terrible-temporal/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Thu, 10 Dec 2026 22:25:20 +0000",
+      "pubDate": "Fri, 11 Dec 2026 22:39:57 +0000",
       "category": "pais"
     },
     {
-      "title": "El 12 de Santo Domingo fue víctima del temporal vaikue",
-      "link": "https://www.popular.com.py/2026/12/10/el-12-de-santo-domingo-fue-victima-del-temporal-vaikue/",
+      "title": "Embajadora Celebrity se quedará sin colectivo anga",
+      "link": "https://www.popular.com.py/2026/12/11/embajadora-celebrity-se-quedara-sin-colectivo-anga/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Thu, 10 Dec 2026 22:23:01 +0000",
+      "pubDate": "Fri, 11 Dec 2026 22:31:42 +0000",
+      "category": "pais"
+    },
+    {
+      "title": "Mateo Gamarra y Romeo Benítez se portaron con la gente necesitada en su valle",
+      "link": "https://www.popular.com.py/2026/12/11/mateo-gamarra-y-romeo-benitez-se-portaron-con-la-gente-necesitada-en-su-valle/",
+      "source": "Popular",
+      "sourceDomain": "popular.com.py",
+      "pubDate": "Fri, 11 Dec 2026 22:31:08 +0000",
+      "category": "pais"
+    },
+    {
+      "title": "¡Brutal feminicidio! Concejala fue asesinada por su expareja, quien luego se autoeliminó",
+      "link": "https://www.popular.com.py/2026/12/11/brutal-feminicidio-concejala-fue-asesinada-por-su-expareja-quien-luego-se-autoelimino/",
+      "source": "Popular",
+      "sourceDomain": "popular.com.py",
+      "pubDate": "Fri, 11 Dec 2026 20:55:06 +0000",
+      "category": "pais"
+    },
+    {
+      "title": "!Vane Dominguez regalará dólares a madres solteras!",
+      "link": "https://www.popular.com.py/2026/12/11/vane-dominguez-regalara-dolares-a-madres-solteras/",
+      "source": "Popular",
+      "sourceDomain": "popular.com.py",
+      "pubDate": "Fri, 11 Dec 2026 20:31:13 +0000",
       "category": "pais"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T14:56:20.742Z",
+  "generatedAt": "2026-12-21T18:19:31.012Z",
   "localFeedUrl": "https://news.google.com/rss/search?q=(%22Nanawa%22%20%22Presidente%20Hayes%22%20OR%20%22Nueva%20Asunci%C3%B3n%22%20%22Presidente%20Hayes%22)%20after%3A2026-01-01&hl=es-419&gl=PY&ceid=PY:es-419",
   "paisSources": [
     "abc.com.py",
@@ -14,6 +14,14 @@
       "source": "La Nación",
       "sourceDomain": null,
       "pubDate": "Wed, 16 Dec 2026 10:56:19 GMT",
+      "category": "barrio"
+    },
+    {
+      "title": "La crecida del río Paraguay afecta a familias ribereñas en Nanawa y activa tareas de asistencia",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN1hvQTNKMHFFam44aGtGdkdGRlp2QUJmM0Fxd2JvMV90SVAzOVZmRTZxd0xRUGYyTzFKYnhobEwwQmVFN0ptdnIyM2c2VkpqQVlHWUV5LU15QWNvRjNHMk5PN2pDSXNnbHNiNVZneExqM3lreGlPbThFNEUyS1ZvU09XVWhZVlpNTTZGZVJuNF82cUhjRlg5NHkxSmw5T2RjdjJQdldjODQtRThDYXFDcHVnVk1ub0xJaExqZUdZcUw4dlZN?oc=5",
+      "source": "NEA HOY",
+      "sourceDomain": null,
+      "pubDate": "Thu, 03 Dec 2026 14:31:27 GMT",
       "category": "barrio"
     },
     {
@@ -38,14 +46,6 @@
       "source": "Última Hora",
       "sourceDomain": null,
       "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT",
-      "category": "barrio"
-    },
-    {
-      "title": "Pronóstico meteorológico de Nanawa, Presidente Hayes, Paraguay",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83bTZYQXZpb0NxbUx5ZVd4eXJBSDU1bWtUVndGTm1YblY0VmJwRjQxVFJMVmxJUEszVHQ0VHRURWJWYnhXWmtiTkZ2U2FhaFFQd1k5bXpEZU13ZTZJbzFPTTBVeEhHZ3lzOUxyRHh2S2N0bFBGLVZCcWxFVnRSUQ?oc=5",
-      "source": "MSN",
-      "sourceDomain": null,
-      "pubDate": "Thu, 05 Mar 2026 01:06:33 GMT",
       "category": "barrio"
     },
     {
@@ -81,14 +81,6 @@
       "category": "barrio"
     },
     {
-      "title": "Presidente Hayes destaca el fortalecimiento de la educación y prevención contra las arbovirosis",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZUZHRm81WUtWdFJBSXZhU0luNmk0TFVIREl6YVA4bUREYWJnSlpXOG5yZVA1SVEyRE93VEZoZWtqekxNaU1xWTJKaUlRRzU3YTJ4UXcxaEd5M3BncmU2OHpwZkhCeWwxVTNsVHZJS1dNMDN2WEpVU2VzTmFaUXR3RlpzLWZ0ZzdvZXRwc1R2U3MzV2RXWW5zekItUFBEMWZpck8wUTJ3aDhRM3NmbXFiQzlsa081dFMwZDBDXzlSMGFMckhVclJ3SzV2N1ZiZ2tmczJDSw?oc=5",
-      "source": "Ministerio de Salud Publica y Bienestar Social",
-      "sourceDomain": null,
-      "pubDate": "Mon, 05 Jan 2026 08:00:00 GMT",
-      "category": "barrio"
-    },
-    {
       "title": "Nanawa: intendente oculta datos y retiene salarios porque tiene respaldo de Bachi, denuncian concejales",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNEpHbnYzbzVtMFVtTG1fSTVrYUlEZEYxLTBocHItSmxJME1BNVBOU2cyV3pMbElxazNWTE9TVVdmeThVclhZRVFzck50SE9ILVczVmsyZzgzN2Nob0dvaDBRYnhmTE1oZnc2aTJRWnZLVkxwWGx0bUNELUYwdU80NHRUaFotMnpiQjFuQVMwX0hYMkRJNGgycWppaWNHTkdnY1Z0aGxYMXRxYWljRmlfTjBNSmdKLWJma2VTNUlPOGJxQ1NWa1ZwejNSTUg3bk9IdVVFMzg0b3FUMU11OUE?oc=5",
       "source": "ABC Color",
@@ -97,139 +89,147 @@
       "category": "barrio"
     },
     {
-      "title": "Senado rechaza veto de Peña y se ratifica en expropiación de un inmueble para la Essap en Nanawa",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdzAyTEwtZE92bEFadnN6NVdxblFTRmxEX2FFRnEwb1NRMVJvQ29lV2I5V2hLQkw1bTFFd0VjTGMtMXhtNk5FUUNXZWVpY0RyX2pxVnl2eUFwcVlJTDBuRHVvb1pJeTcyekFiZE00aEdVQW50RXFPaXhlTlhvR3RkTTJnQzdPblZ2YXVCNVVobmR5Tmp1Y3p6UldPdEtLMUgwd2RzOHpPUnNtT0hJaHJxSkZfLUFNb3ItWTFwM0xVWERkdGppcW1mWmdPNDlldWx6Zm5PSGhHUQ?oc=5",
-      "source": "ABC Color",
+      "title": "Presidente Hayes destaca el fortalecimiento de la educación y prevención contra las arbovirosis",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZUZHRm81WUtWdFJBSXZhU0luNmk0TFVIREl6YVA4bUREYWJnSlpXOG5yZVA1SVEyRE93VEZoZWtqekxNaU1xWTJKaUlRRzU3YTJ4UXcxaEd5M3BncmU2OHpwZkhCeWwxVTNsVHZJS1dNMDN2WEpVU2VzTmFaUXR3RlpzLWZ0ZzdvZXRwc1R2U3MzV2RXWW5zekItUFBEMWZpck8wUTJ3aDhRM3NmbXFiQzlsa081dFMwZDBDXzlSMGFMckhVclJ3SzV2N1ZiZ2tmczJDSw?oc=5",
+      "source": "Ministerio de Salud Publica y Bienestar Social",
       "sourceDomain": null,
-      "pubDate": "Tue, 29 Sep 2026 07:00:00 GMT",
+      "pubDate": "Mon, 05 Jan 2026 08:00:00 GMT",
       "category": "barrio"
     },
     {
-      "title": "El Niño: Albergues llenos y riesgo de brotes, el desafío sanitario de Paraguay ",
-      "link": "https://www.abc.com.py/nacionales/2026/12/20/el-nino-albergues-llenos-y-riesgo-de-brotes-el-desafio-sanitario-de-paraguay/",
+      "title": "Migraciones actualiza el estado de los pasos fronterizos afectados por inundaciones y desbordes hídricos",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWWJZbGpZemE5eGZXZm94Z09oRm1Pdm1hVmdGRzFZZFdQM0UwNlFpaXJjTU5VMDNvdGhFLXdlc1Q1amY2dl9VOUNQdllrMjN6RXYzZjNoTkNuLWQ2OG1ENk9sTy1qTXpjVXFqbHBzR1JxaWtvVnZFOUxTSTM1ODF0bmREYnY0eVY3Q2JUaHZDNVpPVnpjRGM5dEJFV3VpaWFWUFhhSi1vcm9BaXJZeklIejNNTF9wVUY2Y1o3d3Y5UFBpZmxBbXJGdmU1b00?oc=5",
+      "source": "migraciones.gov.py",
+      "sourceDomain": null,
+      "pubDate": "Mon, 21 Dec 2026 14:36:05 GMT",
+      "category": "barrio"
+    },
+    {
+      "title": "DNIT muda su oficina de Concepción por el avance de las aguas",
+      "link": "https://www.abc.com.py/nacionales/2026/12/21/dnit-muda-su-oficina-de-concepcion-por-el-avance-de-las-aguas/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Sun, 20 Dec 2026 14:30:32 +0000",
+      "pubDate": "Mon, 21 Dec 2026 18:15:48 +0000",
       "category": "pais"
     },
     {
-      "title": "SEN despliega un equipo para relevar daños del temporal en San Juan Bautista",
-      "link": "https://www.abc.com.py/clima/2026/12/20/sen-despliega-un-equipo-para-relevar-danos-del-temporal-en-san-juan-bautista/",
+      "title": "Miss Paraguay Celeste Cibils competirá próximamente en el Reinado Internacional del Café",
+      "link": "https://www.popular.com.py/2026/12/21/miss-paraguay-celeste-cibils-competira-proximamente-en-el-reinado-internacional-del-cafe/",
+      "source": "Popular",
+      "sourceDomain": "popular.com.py",
+      "pubDate": "Mon, 21 Dec 2026 18:13:41 +0000",
+      "category": "pais"
+    },
+    {
+      "title": "Ueno Bank: ¿qué pasará con los G. 2,5 billones en depósitos del sector público?",
+      "link": "https://www.abc.com.py/economia/2026/12/21/ueno-bank-que-pasara-con-los-g-25-billones-en-depositos-del-sector-publico/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Sun, 20 Dec 2026 14:17:24 +0000",
+      "pubDate": "Mon, 21 Dec 2026 18:06:02 +0000",
       "category": "pais"
     },
     {
-      "title": "Controversia en el JEM: temen que reglamento facilite uso de influencias en concursos públicos  ",
-      "link": "https://www.abc.com.py/nacionales/2026/12/20/controversia-en-el-jem-temen-que-reglamento-facilite-uso-de-influencias-en-concursos-publicos/",
+      "title": "Control de rutina reveló un cargamento de piedras preciosas procedente de Paraguay",
+      "link": "https://www.abc.com.py/este/2026/12/21/control-de-rutina-revelo-un-cargamento-de-piedras-preciosas-procedente-de-paraguay/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Sun, 20 Dec 2026 14:17:22 +0000",
+      "pubDate": "Mon, 21 Dec 2026 18:04:32 +0000",
       "category": "pais"
     },
     {
-      "title": "Crecida sigue imparable: estos son niveles del río Paraguay a lo largo del país",
-      "link": "https://www.abc.com.py/nacionales/2026/12/20/crecida-sigue-imparable-estos-son-niveles-del-rio-paraguay-a-lo-largo-del-pais/",
+      "title": "Crecida del río: MEC reorientará US$ 1 millón de su presupuesto para casi 90 escuelas dañadas",
+      "link": "https://www.abc.com.py/nacionales/2026/12/21/crecida-del-rio-mec-reorientara-us-1-millon-de-su-presupuesto-para-casi-90-escuelas-danadas/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Sun, 20 Dec 2026 14:14:21 +0000",
+      "pubDate": "Mon, 21 Dec 2026 18:02:46 +0000",
       "category": "pais"
     },
     {
-      "title": "Video: “Esto no nos va a terminar...”, afirma el párroco de Puerto Antequera",
-      "link": "https://www.abc.com.py/clima/2026/12/20/video-esto-no-nos-va-a-terminar-afirma-el-parroco-de-puerto-antequera/",
+      "title": "Mercado 4 extiende horarios hasta las 22:00 por fiestas y activa controles",
+      "link": "https://www.abc.com.py/nacionales/2026/12/21/mercado-4-extiende-horarios-hasta-las-2200-por-fiestas-y-activa-controles/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Sun, 20 Dec 2026 14:12:19 +0000",
+      "pubDate": "Mon, 21 Dec 2026 17:38:03 +0000",
       "category": "pais"
     },
     {
-      "title": "BCP confirma que nunca autorizó el pago exclusivo en títulos y exige plan de normalización para afectados de Cadiem",
-      "link": "https://www.abc.com.py/economia/2026/12/20/bcp-confirma-que-nunca-autorizo-el-pago-exclusivo-en-titulos-y-exige-plan-de-normalizacion-para-afectados-de-cadiem/",
+      "title": "Cómo ayudar a los damnificados por las inundaciones: dónde donar y cómo ser voluntario",
+      "link": "https://www.abc.com.py/nacionales/2026/12/14/crecida-del-rio-paraguay-en-asuncion-donde-donar-ser-voluntario-y-apoyar-hoy/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Sun, 20 Dec 2026 14:04:53 +0000",
+      "pubDate": "Mon, 21 Dec 2026 17:38:00 +0000",
       "category": "pais"
     },
     {
-      "title": "(VIDEO) ¡Pipino Cuevas fue ovacionado ashá por una canción del “Puma”!",
-      "link": "https://www.popular.com.py/2026/12/20/video-pipino-cuevas-fue-ovacionado-asha-por-una-cancion-del-puma/",
-      "source": "Popular",
-      "sourceDomain": "popular.com.py",
-      "pubDate": "Sun, 20 Dec 2026 14:04:35 +0000",
-      "category": "pais"
-    },
-    {
-      "title": "#LaMafiaManda: exdirector de inteligencia de Senad seguirá en prisión",
-      "link": "https://www.abc.com.py/nacionales/2026/12/20/lamafiamanda-exdirector-de-inteligencia-de-senad-seguira-en-prision/",
+      "title": "Aislamiento por crecidas y carencias golpean a pacientes del IPS",
+      "link": "https://www.abc.com.py/nacionales/2026/12/21/aislamiento-por-crecidas-y-carencias-golpean-a-pacientes-del-ips/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Sun, 20 Dec 2026 13:09:16 +0000",
+      "pubDate": "Mon, 21 Dec 2026 17:36:56 +0000",
       "category": "pais"
     },
     {
-      "title": "BCP solicita a clientes de Ueno devolver pagos indebidos del Fondo de Garantía",
-      "link": "https://www.abc.com.py/economia/2026/12/20/bcp-solicita-a-clientes-de-ueno-devolver-pagos-indebidos-del-fondo-de-garantia/",
+      "title": "Atome demandará al Paraguay por derogar decretos de energía a mediados de enero, anuncia",
+      "link": "https://www.abc.com.py/economia/2026/12/21/atome-demandara-al-paraguay-por-derogar-decretos-de-energia-a-mediados-de-enero-anuncia/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Sun, 20 Dec 2026 13:05:32 +0000",
+      "pubDate": "Mon, 21 Dec 2026 17:27:30 +0000",
       "category": "pais"
     },
     {
-      "title": "(GALERÍA) Vane Trinidad se puso generosa: “Este año seré yo la mamá Noel”",
-      "link": "https://www.popular.com.py/2026/12/20/galeria-vane-trinidad-se-puso-generosa-este-ano-sere-yo-la-mama-noel/",
+      "title": "(GALERÍA) Exmodelo posó con su torta de cumple, pero un detalle llamó más la atención",
+      "link": "https://www.popular.com.py/2026/12/21/galeria-exmodelo-poso-con-su-torta-de-cumple-pero-un-detalle-llamo-mas-la-atencion/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Sun, 20 Dec 2026 13:00:39 +0000",
+      "pubDate": "Mon, 21 Dec 2026 17:03:12 +0000",
       "category": "pais"
     },
     {
-      "title": "(VIDEO) ¡Hesukena! Le perreó a su papá y la trozaron en las redes",
-      "link": "https://www.popular.com.py/2026/12/20/video-hesukena-le-perreo-a-su-papa-y-la-trozaron-en-las-redes/",
+      "title": "(VIDEO) ¡Mirna Pereira tiene su propia casa de soltera recuperada!",
+      "link": "https://www.popular.com.py/2026/12/21/video-mirna-pereira-tiene-su-propia-casa-de-soltera-recuperada/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Sun, 20 Dec 2026 12:09:25 +0000",
+      "pubDate": "Mon, 21 Dec 2026 16:03:38 +0000",
       "category": "pais"
     },
     {
-      "title": "¡Cole se inundó y piden socorro!",
-      "link": "https://www.popular.com.py/2026/12/20/cole-se-inundo-y-piden-socorro/",
+      "title": "Identificaron al arrastrado por raudal",
+      "link": "https://www.popular.com.py/2026/12/21/identificaron-al-arrastrado-por-raudal/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Sun, 20 Dec 2026 11:55:46 +0000",
+      "pubDate": "Mon, 21 Dec 2026 15:33:48 +0000",
       "category": "pais"
     },
     {
-      "title": "(VIDEO) ¡El “motorcito” de la Albirroja festejó un campeonato con su lapa!",
-      "link": "https://www.popular.com.py/2026/12/20/video-el-motorcito-de-la-albirroja-festejo-un-campeonato-con-su-lapa/",
+      "title": "¿Le molesta su pechochidad? ¡Pelotera sensual de Libertad salió a responder!",
+      "link": "https://www.popular.com.py/2026/12/21/le-molesta-su-pechochidad-pelotera-sensual-de-libertad-salio-a-responder/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Sun, 20 Dec 2026 11:04:53 +0000",
+      "pubDate": "Mon, 21 Dec 2026 15:07:30 +0000",
       "category": "pais"
     },
     {
-      "title": "(VIDEO) ¡Dionoguade! ¡Víboras invaden las calles y casas de Ayolas!",
-      "link": "https://www.popular.com.py/2026/12/20/video-dionoguade-viboras-invaden-las-calles-y-casas-de-ayolas/",
+      "title": "Ombotyma paso fronterizo Falcón Clorinda por la crecida",
+      "link": "https://www.popular.com.py/2026/12/21/ombotyma-paso-fronterizo-falcon-clorinda-por-la-crecida/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Sun, 20 Dec 2026 10:45:02 +0000",
+      "pubDate": "Mon, 21 Dec 2026 14:58:37 +0000",
       "category": "pais"
     },
     {
-      "title": "(VIDEO) ¡Cháke! Abandonar a tu mascota te puede costar ir a la cacerolita",
-      "link": "https://www.popular.com.py/2026/12/20/video-chake-abandonar-a-tu-mascota-te-puede-costar-ir-a-la-cacerolita/",
+      "title": "Hallan sin vida a exdire de Cultura de San Lorenzo",
+      "link": "https://www.popular.com.py/2026/12/21/hallan-sin-vida-a-exdire-de-cultura-de-san-lorenzo/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Sun, 20 Dec 2026 09:34:13 +0000",
+      "pubDate": "Mon, 21 Dec 2026 14:57:31 +0000",
       "category": "pais"
     },
     {
-      "title": "¡Kalé salió bien de su operación!",
-      "link": "https://www.popular.com.py/2026/12/19/kale-salio-bien-de-su-operacion/",
+      "title": "¿Asalto o sicariato? Mbo’ehára ojejuka",
+      "link": "https://www.popular.com.py/2026/12/21/asalto-o-sicariato-mboehara-ojejuka/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Sat, 19 Dec 2026 23:48:13 +0000",
+      "pubDate": "Mon, 21 Dec 2026 14:11:44 +0000",
       "category": "pais"
     }
   ]

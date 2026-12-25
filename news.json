@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:59:24.641Z",
+  "generatedAt": "2026-12-25T16:03:18.543Z",
   "localFeedUrl": "https://news.google.com/rss/search?q=(%22Nanawa%22%20%22Presidente%20Hayes%22%20OR%20%22Nueva%20Asunci%C3%B3n%22%20%22Presidente%20Hayes%22)%20after%3A2026-01-01&hl=es-419&gl=PY&ceid=PY:es-419",
   "paisSources": [
     "abc.com.py",
@@ -13,7 +13,7 @@
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbWdPb19vMEplMmZXMFhKZmVoQy0wRnB4aTRhYXFtRGlxU0NoSWZfMFI4NlRFU0NGUi1sVm1vaVNrclFfdDlPRE5MT0pvU1FwMVJzSTh5OXBZX1NQTGxpZkx4blA4azg3eDliTGp1MllwSlo5QzgtZ1UwNWUzaUtHUzY3MlpUdWRrLUw5c2E0Mmd6aXNNTVlxNC1tWlh3QWE2U1J3UDN0bHdiQXFuNXdIOTh3WHZWMVRkdTB5UmJhNDJ5QUFJN2tiVVhORVFfTjZqMGtLNVQ5M0diZ1F4cTM0?oc=5",
       "source": "La Nación",
       "sourceDomain": null,
-      "pubDate": "Wed, 16 Dec 2026 10:56:19 GMT",
+      "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
       "category": "barrio"
     },
     {
@@ -22,6 +22,14 @@
       "source": "DataChaco",
       "sourceDomain": null,
       "pubDate": "Mon, 21 Dec 2026 22:23:17 GMT",
+      "category": "barrio"
+    },
+    {
+      "title": "La crecida del río Paraguay afecta a familias ribereñas en Nanawa y activa tareas de asistencia",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN1hvQTNKMHFFam44aGtGdkdGRlp2QUJmM0Fxd2JvMV90SVAzOVZmRTZxd0xRUGYyTzFKYnhobEwwQmVFN0ptdnIyM2c2VkpqQVlHWUV5LU15QWNvRjNHMk5PN2pDSXNnbHNiNVZneExqM3lreGlPbThFNEUyS1ZvU09XVWhZVlpNTTZGZVJuNF82cUhjRlg5NHkxSmw5T2RjdjJQdldjODQtRThDYXFDcHVnVk1ub0xJaExqZUdZcUw4dlZN?oc=5",
+      "source": "NEA HOY",
+      "sourceDomain": null,
+      "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
       "category": "barrio"
     },
     {
@@ -49,14 +57,6 @@
       "category": "barrio"
     },
     {
-      "title": "Presidente Hayes conoció a los campeones del portal del chaco",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS2s2X0h6UkV1ODVGRFhCR0czbVBsLWhaa1czMlZ0RHlfZXJ4cFJSY0J0OEprdF9YMnNTTXVWZ1F4dWVGS19sZWVCY3lPNHFHWlZhU0JtbnY2V0QzSU54TWt6Zko5QWgxV3lJUzhNRjNqWmUtQlJOWTl0Y3pKOFJhTEZfUkdFUlFKRzhCdjNn?oc=5",
-      "source": "Secretaria Nacional de Deportes – SND",
-      "sourceDomain": null,
-      "pubDate": "Fri, 03 Jul 2026 07:00:00 GMT",
-      "category": "barrio"
-    },
-    {
       "title": "Nanawa: Hallan camioneta similar a usada en crimen de Eusebio Ayala",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb2JZbnU0a1dUbGstRmJsM1JHUlQ3cUFPY1lXbEExakJkVnozSTlNSUJ1bmw2U3p4WEgxU2k4OTU0LTJqNGpsVDR2eG1zTlVIMmpiLUw3M000bzYwNFZ4ekVVZ0JESlJ5bGxJV2hsVEZHUk5ELUNyWFhtUV9Yc1pwNTRic0xVTUF3QnpYRWZOcndLNk1mTHJwZVljb1VrSkRQN2l5RzVBNllSMWgxd0E?oc=5",
       "source": "NPY",
@@ -65,11 +65,27 @@
       "category": "barrio"
     },
     {
+      "title": "Presidente Hayes conoció a los campeones del portal del chaco",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS2s2X0h6UkV1ODVGRFhCR0czbVBsLWhaa1czMlZ0RHlfZXJ4cFJSY0J0OEprdF9YMnNTTXVWZ1F4dWVGS19sZWVCY3lPNHFHWlZhU0JtbnY2V0QzSU54TWt6Zko5QWgxV3lJUzhNRjNqWmUtQlJOWTl0Y3pKOFJhTEZfUkdFUlFKRzhCdjNn?oc=5",
+      "source": "Secretaria Nacional de Deportes – SND",
+      "sourceDomain": null,
+      "pubDate": "Fri, 03 Jul 2026 07:00:00 GMT",
+      "category": "barrio"
+    },
+    {
       "title": "Nanawa: intendente oculta datos y retiene salarios porque tiene respaldo de Bachi, denuncian concejales",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNEpHbnYzbzVtMFVtTG1fSTVrYUlEZEYxLTBocHItSmxJME1BNVBOU2cyV3pMbElxazNWTE9TVVdmeThVclhZRVFzck50SE9ILVczVmsyZzgzN2Nob0dvaDBRYnhmTE1oZnc2aTJRWnZLVkxwWGx0bUNELUYwdU80NHRUaFotMnpiQjFuQVMwX0hYMkRJNGgycWppaWNHTkdnY1Z0aGxYMXRxYWljRmlfTjBNSmdKLWJma2VTNUlPOGJxQ1NWa1ZwejNSTUg3bk9IdVVFMzg0b3FUMU11OUE?oc=5",
       "source": "ABC Color",
       "sourceDomain": null,
       "pubDate": "Fri, 21 Aug 2026 07:00:00 GMT",
+      "category": "barrio"
+    },
+    {
+      "title": "Presidente Hayes: fortalecen atención médica en la comunidad indígena Toba Qom",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSndwNU9vZTgyWU9ubjROc19XSFUtTkw3OXBiZ2g0MnpadXpHZTRENnFfdDJnRjgtQXdGa0xRTnRNVEVXWUtZQWtDOFF0RWV1b3ktUkowMVgtd0tCcGVqLUhoTVl4RHVlNXVIVzVXQ3pkbG9jaXdGQ1NuR0M5cWZDQlJNYjJTTVpHdUtzLThLX1pVeTNoMDVJZzJUVXpQN2ZwMXpBMzJQUVI2X1NLQ1VBQ3ZQbE1xRkp1bG5pSEpvaw?oc=5",
+      "source": "La Nación",
+      "sourceDomain": null,
+      "pubDate": "Sat, 22 Aug 2026 07:00:00 GMT",
       "category": "barrio"
     },
     {
@@ -89,147 +105,131 @@
       "category": "barrio"
     },
     {
-      "title": "Migraciones actualiza el estado de los pasos fronterizos afectados por inundaciones y desbordes hídricos",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWWJZbGpZemE5eGZXZm94Z09oRm1Pdm1hVmdGRzFZZFdQM0UwNlFpaXJjTU5VMDNvdGhFLXdlc1Q1amY2dl9VOUNQdllrMjN6RXYzZjNoTkNuLWQ2OG1ENk9sTy1qTXpjVXFqbHBzR1JxaWtvVnZFOUxTSTM1ODF0bmREYnY0eVY3Q2JUaHZDNVpPVnpjRGM5dEJFV3VpaWFWUFhhSi1vcm9BaXJZeklIejNNTF9wVUY2Y1o3d3Y5UFBpZmxBbXJGdmU1b00?oc=5",
-      "source": "migraciones.gov.py",
-      "sourceDomain": null,
-      "pubDate": "Mon, 21 Dec 2026 14:36:05 GMT",
-      "category": "barrio"
-    },
-    {
-      "title": "La crecida del río Paraguay afecta a familias ribereñas en Nanawa y activa tareas de asistencia",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN1hvQTNKMHFFam44aGtGdkdGRlp2QUJmM0Fxd2JvMV90SVAzOVZmRTZxd0xRUGYyTzFKYnhobEwwQmVFN0ptdnIyM2c2VkpqQVlHWUV5LU15QWNvRjNHMk5PN2pDSXNnbHNiNVZneExqM3lreGlPbThFNEUyS1ZvU09XVWhZVlpNTTZGZVJuNF82cUhjRlg5NHkxSmw5T2RjdjJQdldjODQtRThDYXFDcHVnVk1ub0xJaExqZUdZcUw4dlZN?oc=5",
-      "source": "NEA HOY",
-      "sourceDomain": null,
-      "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
-      "category": "barrio"
-    },
-    {
-      "title": "Sin caminos ni escuelas: las barreras que mantienen en la pobreza a los indígenas en Paraguay",
-      "link": "https://www.abc.com.py/nacionales/2026/12/24/sin-caminos-ni-escuelas-las-barreras-que-mantienen-en-la-pobreza-a-los-indigenas-en-paraguay/",
+      "title": "Navidad sin títulos: la deuda del MEC con más de 10.000 universitarios sigue sin resolverse",
+      "link": "https://www.abc.com.py/nacionales/2026/12/25/navidad-sin-titulos-la-deuda-del-mec-con-mas-de-10000-universitarios-sigue-sin-resolverse/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Thu, 24 Dec 2026 15:49:23 +0000",
+      "pubDate": "Fri, 25 Dec 2026 15:55:36 +0000",
       "category": "pais"
     },
     {
-      "title": "Gobierno se acerca al gobernador Estigarribia mediante apertura del MEC",
-      "link": "https://www.abc.com.py/politica/2026/12/24/gobierno-se-acerca-al-gobernador-estigarribia-mediante-apertura-del-mec/",
+      "title": "Joven resulta herida por arma de fuego durante confuso episodio en una fiesta de Navidad",
+      "link": "https://www.abc.com.py/este/2026/12/25/joven-resulta-herida-por-arma-de-fuego-durante-confuso-episodio-en-una-fiesta-de-navidad/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Thu, 24 Dec 2026 15:47:33 +0000",
+      "pubDate": "Fri, 25 Dec 2026 15:22:06 +0000",
       "category": "pais"
     },
     {
-      "title": "Caja Municipal de Jubilaciones intima a doce intendentes morosos ",
-      "link": "https://www.abc.com.py/politica/2026/12/24/caja-municipal-de-jubilaciones-intima-a-doce-intendentes-morosos/",
+      "title": "Encarnación: desde temprano, turistas eligen la playa para disfrutar en Navidad",
+      "link": "https://www.abc.com.py/viajes/2026/12/25/encarnacion-desde-temprano-turistas-eligen-la-playa-para-disfrutar-en-navidad/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Thu, 24 Dec 2026 15:44:32 +0000",
+      "pubDate": "Fri, 25 Dec 2026 15:16:53 +0000",
       "category": "pais"
     },
     {
-      "title": "“Hay familias que aún no tienen un colchón seco”: Soledad Núñez destaca la solidaridad frente a la catástrofe",
-      "link": "https://www.abc.com.py/nacionales/2026/12/24/hay-familias-que-aun-no-tienen-un-colchon-seco-soledad-nunez-destaca-la-solidaridad-frente-a-la-catastrofe/",
+      "title": "Fiscalía pide 5 años de cárcel para ex intendente de Lambaré Armando Gómez",
+      "link": "https://www.abc.com.py/nacionales/2026/12/25/fiscalia-pide-5-anos-de-carcel-para-ex-intendente-de-lambare-armando-gomez/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Thu, 24 Dec 2026 15:35:05 +0000",
+      "pubDate": "Fri, 25 Dec 2026 15:02:20 +0000",
       "category": "pais"
     },
     {
-      "title": "Video: planta asfáltica de Asunción está inundada y bacheo queda interrumpido",
-      "link": "https://www.abc.com.py/nacionales/2026/12/24/planta-asfaltica-municipal-de-asuncion-esta-inundada-y-bacheo-queda-interrumpido/",
+      "title": "Albergue de emergencia en predio del IPS: alivio navideño frente a una crisis",
+      "link": "https://www.abc.com.py/nacionales/2026/12/25/albergue-de-emergencia-en-predio-del-ips-alivio-navideno-frente-a-una-crisis/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Thu, 24 Dec 2026 15:24:10 +0000",
+      "pubDate": "Fri, 25 Dec 2026 15:02:14 +0000",
       "category": "pais"
     },
     {
-      "title": "Cae joven maleante por el asesinato del chespi Coyote en Ypané",
-      "link": "https://www.abc.com.py/policiales/2026/12/24/cae-joven-maleante-por-el-asesinato-del-chespi-coyote-en-ypane/",
+      "title": "(VIDEO) ¡Dionoguarde! El sustazo que tuvo Tim Payne en medio de sus vacaciones",
+      "link": "https://www.popular.com.py/2026/12/25/video-dionoguarde-el-sustazo-que-tuvo-tim-payne-en-medio-de-sus-vacaciones/",
+      "source": "Popular",
+      "sourceDomain": "popular.com.py",
+      "pubDate": "Fri, 25 Dec 2026 15:00:23 +0000",
+      "category": "pais"
+    },
+    {
+      "title": "Villeta: registran 575 familias afectadas por las inundaciones y refuerzan la asistencia municipal",
+      "link": "https://www.abc.com.py/nacionales/2026/12/25/villeta-registran-575-familias-afectadas-por-las-inundaciones-y-refuerzan-la-asistencia-municipal/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Thu, 24 Dec 2026 15:19:07 +0000",
+      "pubDate": "Fri, 25 Dec 2026 14:40:40 +0000",
       "category": "pais"
     },
     {
-      "title": "Gobierno registra más de 45.400 familias afectadas por inundaciones",
-      "link": "https://www.abc.com.py/nacionales/2026/12/24/gobierno-registra-mas-de-45400-familias-afectadas-por-las-inundaciones/",
+      "title": "Tormentas y descenso de la temperatura: así cambiará el clima en Paraguay este fin de semana ",
+      "link": "https://www.abc.com.py/clima/2026/12/25/tormentas-y-descenso-de-la-temperatura-asi-cambiara-el-clima-en-paraguay-este-fin-de-semana/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Thu, 24 Dec 2026 15:13:59 +0000",
+      "pubDate": "Fri, 25 Dec 2026 14:22:43 +0000",
       "category": "pais"
     },
     {
-      "title": "Inundaciones golpean a industrias: Gobierno evalúa medidas ante suspensiones laborales",
-      "link": "https://www.abc.com.py/economia/2026/12/24/inundaciones-golpean-a-industrias-gobierno-evalua-medidas-ante-suspensiones-laborales/",
+      "title": "Primer bebé de Navidad nació a la 00:25 en San Pedro",
+      "link": "https://www.popular.com.py/2026/12/25/primer-bebe-de-navidad-nacio-a-la-0025-en-san-pedro/",
+      "source": "Popular",
+      "sourceDomain": "popular.com.py",
+      "pubDate": "Fri, 25 Dec 2026 14:18:34 +0000",
+      "category": "pais"
+    },
+    {
+      "title": "Lo que deja el 2026 en Salud: hospitales saturados, deudas millonarias y promesas rotas en Paraguay",
+      "link": "https://www.abc.com.py/nacionales/2026/12/25/lo-que-deja-el-2026-en-salud-hospitales-saturados-deudas-millonarias-y-promesas-rotas-en-paraguay/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Thu, 24 Dec 2026 15:00:13 +0000",
+      "pubDate": "Fri, 25 Dec 2026 14:11:04 +0000",
       "category": "pais"
     },
     {
-      "title": "Regalo navideño: ¡Paiko sinfónico está en las redes!",
-      "link": "https://www.popular.com.py/2026/12/24/regalo-navideno-paiko-sinfonico-esta-en-las-redes/",
+      "title": "¡Se supo de qué murió el actor Clint Eastwood!",
+      "link": "https://www.popular.com.py/2026/12/25/se-supo-de-que-murio-el-actor-clint-eastwood/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Thu, 24 Dec 2026 15:00:08 +0000",
+      "pubDate": "Fri, 25 Dec 2026 14:01:24 +0000",
       "category": "pais"
     },
     {
-      "title": "PESEBRE VIVIENTE DE LOS FAMOSOS.       ¡Feliz Nochebuena y que nuestro querido Paraguay vuelva a brillar!",
-      "link": "https://www.popular.com.py/2026/12/24/pesebre-viviente-de-los-famosos-feliz-nochebuena-y-que-nuestro-querido-paraguay-vuelva-a-brillar/",
+      "title": "Crecida ya superó récord histórico de 1983",
+      "link": "https://www.popular.com.py/2026/12/25/crecida-ya-supero-record-historico-de-1983/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Thu, 24 Dec 2026 14:22:16 +0000",
+      "pubDate": "Fri, 25 Dec 2026 13:34:14 +0000",
       "category": "pais"
     },
     {
-      "title": "¡Expelotero se volvió un preso sãmbuku!",
-      "link": "https://www.popular.com.py/2026/12/24/expelotero-se-volvio-un-preso-sambuku/",
+      "title": "(GALERÍA) Nadia Ferreira: “Si hay algo por lo que no dejo de darle gracias a Dios, es por…”",
+      "link": "https://www.popular.com.py/2026/12/25/galeria-nadia-ferreira-si-hay-algo-por-lo-que-no-dejo-de-darle-gracias-a-dios-es-por/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Thu, 24 Dec 2026 14:04:36 +0000",
+      "pubDate": "Fri, 25 Dec 2026 13:05:19 +0000",
       "category": "pais"
     },
     {
-      "title": "(VIDEO) ¡Marilina se reencontró con un chipero y lo volvió a ayudar!",
-      "link": "https://www.popular.com.py/2026/12/24/video-marilina-se-reencontro-con-un-chipero-y-lo-volvio-a-ayudar/",
+      "title": "¡Dos modelos purean por sus títulos de cronistas deportivas!",
+      "link": "https://www.popular.com.py/2026/12/25/dos-modelos-purean-por-sus-titulos-de-cronistas-deportivas/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Thu, 24 Dec 2026 13:08:10 +0000",
+      "pubDate": "Fri, 25 Dec 2026 12:08:18 +0000",
       "category": "pais"
     },
     {
-      "title": "(VIDEO) ¡Famoso cantante internacional estuvo en el bañado sur repartiendo comidas!",
-      "link": "https://www.popular.com.py/2026/12/24/video-famoso-cantante-internacional-estuvo-en-el-banado-sur-repartiendo-comidas/",
+      "title": "¡Emotivo recuerdo a Iván Almeida a tres años de su muerte!",
+      "link": "https://www.popular.com.py/2026/12/25/emotivo-recuerdo-a-ivan-almeida-a-tres-anos-de-su-muerte/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Thu, 24 Dec 2026 12:03:05 +0000",
+      "pubDate": "Fri, 25 Dec 2026 11:04:02 +0000",
       "category": "pais"
     },
     {
-      "title": "(VIDEO) ¡Laurys Dyva y un regalazo de Navidad que emocionó al rollo!",
-      "link": "https://www.popular.com.py/2026/12/24/video-laurys-dyva-y-un-regalazo-de-navidad-que-emociono-al-rollo/",
+      "title": "¡Miss Expo dijo que ahora quiere ser Miss Paraguay!",
+      "link": "https://www.popular.com.py/2026/12/25/miss-expo-dijo-que-ahora-quiere-ser-miss-paraguay/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Thu, 24 Dec 2026 11:01:26 +0000",
-      "category": "pais"
-    },
-    {
-      "title": "(VIDEO) ¿Suena bien? ¡Alder Alcides estrenó su canción dedicada al aguinaldo!",
-      "link": "https://www.popular.com.py/2026/12/24/video-suena-bien-alder-alcides-estreno-su-cancion-dedicada-al-aguinaldo/",
-      "source": "Popular",
-      "sourceDomain": "popular.com.py",
-      "pubDate": "Thu, 24 Dec 2026 10:39:04 +0000",
-      "category": "pais"
-    },
-    {
-      "title": "(VIDEO) ¡Tito Torres anunció que cuelga los botines!",
-      "link": "https://www.popular.com.py/2026/12/24/video-tito-torres-anuncio-que-cuelga-los-botines/",
-      "source": "Popular",
-      "sourceDomain": "popular.com.py",
-      "pubDate": "Thu, 24 Dec 2026 09:47:40 +0000",
+      "pubDate": "Fri, 25 Dec 2026 10:47:25 +0000",
       "category": "pais"
     }
   ]

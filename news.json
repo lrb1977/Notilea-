@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T16:51:30.334Z",
+  "generatedAt": "2026-12-30T16:40:24.321Z",
   "localFeedUrl": "https://news.google.com/rss/search?q=(%22Nanawa%22%20%22Presidente%20Hayes%22%20OR%20%22Nueva%20Asunci%C3%B3n%22%20%22Presidente%20Hayes%22)%20after%3A2026-01-01&hl=es-419&gl=PY&ceid=PY:es-419",
   "paisSources": [
     "abc.com.py",
@@ -14,6 +14,14 @@
       "source": "La Nación",
       "sourceDomain": null,
       "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "category": "barrio"
+    },
+    {
+      "title": "Presidente Hayes conoció a los campeones del portal del chaco",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS2s2X0h6UkV1ODVGRFhCR0czbVBsLWhaa1czMlZ0RHlfZXJ4cFJSY0J0OEprdF9YMnNTTXVWZ1F4dWVGS19sZWVCY3lPNHFHWlZhU0JtbnY2V0QzSU54TWt6Zko5QWgxV3lJUzhNRjNqWmUtQlJOWTl0Y3pKOFJhTEZfUkdFUlFKRzhCdjNn?oc=5",
+      "source": "Secretaria Nacional de Deportes – SND",
+      "sourceDomain": null,
+      "pubDate": "Fri, 03 Jul 2026 07:00:00 GMT",
       "category": "barrio"
     },
     {
@@ -33,6 +41,14 @@
       "category": "barrio"
     },
     {
+      "title": "Proyecto de ley busca potenciar desarrollo territorial en municipios de Presidente Hayes y Central",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fR0htTVN6SzFKdVh0bThCMlRvTEZ3bV9peVk4XzdTOF9xcjBTR2hBMU8tUWwyUG1RazdBSnBONnZyYVNHM3AwMnR6bmlVSjVjSXFxVTZqNkE3RTg?oc=5",
+      "source": "Cámara de Diputados",
+      "sourceDomain": null,
+      "pubDate": "Thu, 30 Apr 2026 07:00:00 GMT",
+      "category": "barrio"
+    },
+    {
       "title": "Con el cruce por Clorinda cerrado, así están los pasos fronterizos entre Argentina y Paraguay",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTVNQ3pPdFk4RWw0UmNDYUVtb3phb2d0NEhOUHVhLTl4bWptTkRXV01KLU1rVlNKNFc0MEVOcGlSUzhfVVEzZEZfdTJyS1NoS0MwQVYzZU1BdWJHN3QtLXB0eHNvZ0lqdlNFSVl6d2pRcGZOd0lGcU1PUmE2ZGUtWnpmbnl4Sks5WS1GVG9NZ2tJSVppZFhOOUN1ejg3RE42YmJ6cHk1bWtLS0daVTBRa1d6WjE0NENZVWFDU1V5MDhZSFU?oc=5",
       "source": "DataChaco",
@@ -41,19 +57,19 @@
       "category": "barrio"
     },
     {
-      "title": "Las inundaciones obligan a suspender plazos judiciales en tres distritos del Chaco",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRkdmbnprSVB1TVRYZzBlOFpPbktrc3BJSTdlUVRQTkVEeFJqbXlYNHpkcURpQ0ZUZE1kcG5RSDRzODE5T2Q4ZDdoandic2VyY3otc3JRVDB4WlZ5YkZBSk9Td2t5X2IxaVpKV3EyR2U0TGFSRXlEQlRTeTQ5cFN6NGNIeHZ1VUZhNjVZWnROQWdQWnIxeDlyZWwwLXVicjJRbVVuV091bjlZcWJKVnRhQkJBREQ3dW9sTldLeWhhbHA1Wlk3aUdHRF8ycGx6Zw?oc=5",
-      "source": "La Nación",
-      "sourceDomain": null,
-      "pubDate": "Thu, 24 Dec 2026 00:16:31 GMT",
-      "category": "barrio"
-    },
-    {
       "title": "Concejales declaran persona non grata a intendente de Nanawa tras denuncias de corrupción",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNGtFdlpmSlBuem5FNV9iSlR2aFRmVm1WQS0zRkxyRWRlWnhVUklYZUNfT204YWx3VHEteExEQlVQTERUcFZ3N2dKa1k0bEpWb2xnWEg1VjlMak9pcDZrVTloVzFvcTd1OENKTGxXSlVxVl8zQjh4OXhxc19EcTNMRHc0dEZ2cktWUWctS3RsUEhkTWVKYjZyNkswV28xOEx0MEtDR2t2SVFzZlFUY0dheWloNm4wdWPSAcQBQVVfeXFMT2ZrTENBeEZYdDFKUGIzZlNHQy00VlNDWjV5YnRWSHlJWGg0LV9BMkhMbDU0RnRoZm5UZWJIc1NISkg0aEVnQ0hGWjA4b01sZlJWd1dsMVdicXYtd3BtSVlEQ0V2ZUVRN2xyWlpLXzNDYTQzSlU4dVNtYnlBTmNSSXhRZkVlcDJ0a1VwN1JYejhBcmg4c2E0RkdtVGhfVm9pNng3ZG4zY3R2c0YxdEF6U19DNmxIdlY3cVRoRjAtRkRkOFZvZQ?oc=5",
       "source": "Última Hora",
       "sourceDomain": null,
       "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT",
+      "category": "barrio"
+    },
+    {
+      "title": "Pronóstico meteorológico de Nanawa, Presidente Hayes, Paraguay",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83bTZYQXZpb0NxbUx5ZVd4eXJBSDU1bWtUVndGTm1YblY0VmJwRjQxVFJMVmxJUEszVHQ0VHRURWJWYnhXWmtiTkZ2U2FhaFFQd1k5bXpEZU13ZTZJbzFPTTBVeEhHZ3lzOUxyRHh2S2N0bFBGLVZCcWxFVnRSUQ?oc=5",
+      "source": "MSN",
+      "sourceDomain": null,
+      "pubDate": "Thu, 05 Mar 2026 01:06:33 GMT",
       "category": "barrio"
     },
     {
@@ -73,6 +89,14 @@
       "category": "barrio"
     },
     {
+      "title": "No hay respuestas a denuncias contra el intendente de Nanawa",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ0FaT1VvdWlpbnktbXNaS3ZEYmpaaVNoQlZrRTlqN2hJZW1lempib1JRUGUyNVJyQ2hKVlZKeDEwWjVBNTlEd0ItRTJZcmJNT3c2eG5FdHhBc2k0WDNhUnphSF9mUEZxRE51X1Y1aVhsdnJGUzRoVHBmcDM5M2o1a0ZIM2JBajM0QUhsVC1DYmfSAZ4BQVVfeXFMT3ZyWF9sT3BGc2o5Q1VRQ1IyQm9Hb2FHbWh0SXVZRW13UU9ETkpFOXNkWEJza1dJRERQNGNnRUhHdHliOVdVaU5ZdUp3UEJIQ1hPbkhmWFBKOGxrZWFNVVlZSHFFeHpCUjJfQUlPVndMUks3MkxGaEZOZnpGcjdvSE9wcGVVS2h4eTJ1T0paeng5aXd0TVpOa2tqM3BjRWc?oc=5",
+      "source": "Última Hora",
+      "sourceDomain": null,
+      "pubDate": "Thu, 18 Jun 2026 07:00:00 GMT",
+      "category": "barrio"
+    },
+    {
       "title": "Nanawa: intendente oculta datos y retiene salarios porque tiene respaldo de Bachi, denuncian concejales",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNEpHbnYzbzVtMFVtTG1fSTVrYUlEZEYxLTBocHItSmxJME1BNVBOU2cyV3pMbElxazNWTE9TVVdmeThVclhZRVFzck50SE9ILVczVmsyZzgzN2Nob0dvaDBRYnhmTE1oZnc2aTJRWnZLVkxwWGx0bUNELUYwdU80NHRUaFotMnpiQjFuQVMwX0hYMkRJNGgycWppaWNHTkdnY1Z0aGxYMXRxYWljRmlfTjBNSmdKLWJma2VTNUlPOGJxQ1NWa1ZwejNSTUg3bk9IdVVFMzg0b3FUMU11OUE?oc=5",
       "source": "ABC Color",
@@ -81,155 +105,131 @@
       "category": "barrio"
     },
     {
-      "title": "Presidente Hayes conoció a los campeones del portal del chaco",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS2s2X0h6UkV1ODVGRFhCR0czbVBsLWhaa1czMlZ0RHlfZXJ4cFJSY0J0OEprdF9YMnNTTXVWZ1F4dWVGS19sZWVCY3lPNHFHWlZhU0JtbnY2V0QzSU54TWt6Zko5QWgxV3lJUzhNRjNqWmUtQlJOWTl0Y3pKOFJhTEZfUkdFUlFKRzhCdjNn?oc=5",
-      "source": "Secretaria Nacional de Deportes – SND",
-      "sourceDomain": null,
-      "pubDate": "Fri, 03 Jul 2026 07:00:00 GMT",
-      "category": "barrio"
-    },
-    {
-      "title": "Feudo de Bachi: A las puertas de las elecciones, apuran manejo político en Nueva Asunción y Nanawa",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY3pHWXZYRzFHRjhmeWh1MlhkTUdBRTFTcGN4WHdicS1JTV9vSldyaFhTY25PUHBCSXBlanJVdTNWOGVPMERzMVZQS3FPM1hlYlRtYnFhTmtJU1NJRFZjUDV3UEVtOWp5Z1NkVHFVeUwwUVJ0TWRXRURobGNXckloaGhueGdCeFhuUlV4UHVScmdaaDRjLTV3Z0F0aHhQRG15XzZDOGY1T3ZJWlRyODRzV052ZVZQV1NqUnVzU2ozLXBBMC1Mb0drWnU2UXFuZTdJdTJ1ZldBaw?oc=5",
-      "source": "ABC Color",
-      "sourceDomain": null,
-      "pubDate": "Sat, 05 Sep 2026 07:00:00 GMT",
-      "category": "barrio"
-    },
-    {
-      "title": "Proyecto de ley busca potenciar desarrollo territorial en municipios de Presidente Hayes y Central",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fR0htTVN6SzFKdVh0bThCMlRvTEZ3bV9peVk4XzdTOF9xcjBTR2hBMU8tUWwyUG1RazdBSnBONnZyYVNHM3AwMnR6bmlVSjVjSXFxVTZqNkE3RTg?oc=5",
-      "source": "Cámara de Diputados",
-      "sourceDomain": null,
-      "pubDate": "Thu, 30 Apr 2026 07:00:00 GMT",
-      "category": "barrio"
-    },
-    {
-      "title": "Policía de Concepción niega denuncias formales de hurtos en casas inundadas ",
-      "link": "https://www.abc.com.py/nacionales/2026/12/29/policia-de-concepcion-niega-denuncias-formales-de-hurtos-en-casas-inundadas/",
+      "title": "Feriados, goles y el laurel bajo la almohada: este es el “recap” de ABC Digital 2026",
+      "link": "https://www.abc.com.py/nacionales/2026/12/30/feriados-goles-y-el-laurel-bajo-la-almohada-este-es-el-recap-de-abc-digital-2026/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Tue, 29 Dec 2026 16:38:24 +0000",
+      "pubDate": "Wed, 30 Dec 2026 16:34:30 +0000",
       "category": "pais"
     },
     {
-      "title": "Precio del tomate: MAG autorizó importación de un millón de kilos pero prioriza producción local",
-      "link": "https://www.abc.com.py/nacionales/2026/12/29/precio-del-tomate-mag-autorizo-importacion-de-un-millon-de-kilos-pero-prioriza-produccion-local/",
+      "title": "Ñeembucú: SEN ordena evacuación y Niñez advierte sobre medidas legales para proteger a niños en Alberdi",
+      "link": "https://www.abc.com.py/nacionales/2026/12/30/neembucu-sen-ordena-evacuacion-y-ninez-advierte-sobre-medidas-legales-para-proteger-a-ninos-en-alberdi/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Tue, 29 Dec 2026 16:36:36 +0000",
+      "pubDate": "Wed, 30 Dec 2026 16:21:10 +0000",
       "category": "pais"
     },
     {
-      "title": "César Rossel presidirá el TSJE durante elecciones internas del 2027",
-      "link": "https://www.abc.com.py/politica/2026/12/29/cesar-rossel-presidira-el-tsje-durante-elecciones-internas-del-2027/",
+      "title": "¡Una Miss solidaria!",
+      "link": "https://www.popular.com.py/2026/12/30/una-miss-solidaria/",
+      "source": "Popular",
+      "sourceDomain": "popular.com.py",
+      "pubDate": "Wed, 30 Dec 2026 16:18:24 +0000",
+      "category": "pais"
+    },
+    {
+      "title": "¡Despedida de Fin de Año de Asunshow!",
+      "link": "https://www.popular.com.py/2026/12/30/despedida-de-fin-de-ano-de-asunshow/",
+      "source": "Popular",
+      "sourceDomain": "popular.com.py",
+      "pubDate": "Wed, 30 Dec 2026 16:15:59 +0000",
+      "category": "pais"
+    },
+    {
+      "title": "¡Modelo salió a rescatar animales y pide ayudami!",
+      "link": "https://www.popular.com.py/2026/12/30/modelo-salio-a-rescatar-animales-y-pide-ayudami/",
+      "source": "Popular",
+      "sourceDomain": "popular.com.py",
+      "pubDate": "Wed, 30 Dec 2026 16:08:39 +0000",
+      "category": "pais"
+    },
+    {
+      "title": "Baruja habla de elevar muros de contención en ciudades ribereñas, pero no menciona a Asunción",
+      "link": "https://www.abc.com.py/economia/2026/12/30/baruja-habla-de-elevar-muros-de-contencion-en-ciudades-riberenas-pero-no-menciona-a-asuncion/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Tue, 29 Dec 2026 16:06:00 +0000",
+      "pubDate": "Wed, 30 Dec 2026 15:48:47 +0000",
       "category": "pais"
     },
     {
-      "title": "(VIDEO) ¡Mirá el tatuaje que se hizo Natty Balbuena por amor al “Kili” Rojas!",
-      "link": "https://www.popular.com.py/2026/12/29/video-mira-el-tatuaje-que-se-hizo-natty-balbuena-por-amor-al-kili-rojas/",
-      "source": "Popular",
-      "sourceDomain": "popular.com.py",
-      "pubDate": "Tue, 29 Dec 2026 16:02:06 +0000",
-      "category": "pais"
-    },
-    {
-      "title": "En medio de tensión con Cuba, Barrios representa al país ante el “Escudo de las Américas” en EE.UU. ",
-      "link": "https://www.abc.com.py/politica/2026/12/29/en-medio-de-tension-con-cuba-barrios-representa-al-pais-ante-el-escudo-de-las-americas-en-eeuu/",
+      "title": "¿Cuáles son los cruces fronterizos que siguen inhabilitados por las inundaciones?",
+      "link": "https://www.abc.com.py/nacionales/2026/12/30/cuales-son-los-cruces-fronterizos-que-siguen-inhabilitados-por-las-inundaciones/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Tue, 29 Dec 2026 15:56:23 +0000",
+      "pubDate": "Wed, 30 Dec 2026 15:38:44 +0000",
       "category": "pais"
     },
     {
-      "title": "El río Paraguay retrocede 59 centímetros en la cuenca del Apa",
-      "link": "https://www.abc.com.py/nacionales/chaco/2026/12/29/el-rio-paraguay-retrocede-59-centimetros-en-la-cuenca-del-apa/",
+      "title": "San Pedro: llegó la balsa, pero todavía no podrá operar por falta de rampas ",
+      "link": "https://www.abc.com.py/clima/2026/12/30/san-pedro-llego-la-balsa-pero-todavia-no-podra-operar-por-falta-de-rampas/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Tue, 29 Dec 2026 15:38:21 +0000",
+      "pubDate": "Wed, 30 Dec 2026 15:27:35 +0000",
       "category": "pais"
     },
     {
-      "title": "Inundaciones ponen en alerta al mercado laboral: ¿Cuántas empresas y trabajadores están expuestos? ",
-      "link": "https://www.abc.com.py/economia/2026/12/29/inundaciones-ponen-en-alerta-al-mercado-laboral-cuantas-empresas-y-trabajadores-estan-expuestos/",
+      "title": "Concepción: ARP lanza duras críticas a autoridades y pide presencia de Alliana",
+      "link": "https://www.abc.com.py/politica/2026/12/30/concepcion-arp-lanza-duras-criticas-a-autoridades-y-pide-presencia-de-alliana/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Tue, 29 Dec 2026 15:35:30 +0000",
+      "pubDate": "Wed, 30 Dec 2026 15:22:47 +0000",
       "category": "pais"
     },
     {
-      "title": "Inundaciones afectan sedes del Ministerio Público: Fiscala General asegura que problemática no paralizará trabajos",
-      "link": "https://www.abc.com.py/nacionales/2026/12/29/inundaciones-afectan-sedes-del-ministerio-publico-fiscala-general-asegura-que-problematica-no-paralizara-trabajos/",
+      "title": "Agricultores cuestionan al MAG por retirar a técnicos de Misiones",
+      "link": "https://www.abc.com.py/economia/2026/12/30/agricultores-cuestionan-al-mag-por-retirar-a-tecnicos-de-misiones/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Tue, 29 Dec 2026 15:28:40 +0000",
+      "pubDate": "Wed, 30 Dec 2026 15:11:25 +0000",
       "category": "pais"
     },
     {
-      "title": "Alberdi: más de 1.050 personas ya salieron y se analiza el marco legal para completar el operativo",
-      "link": "https://www.abc.com.py/nacionales/2026/12/29/alberdi-mas-de-1050-personas-ya-salieron-y-se-analiza-el-marco-legal-para-completar-el-operativo/",
+      "title": "Caso Luz Candado: querella adhesiva contra Santiago Peña y pedido para incluir a Leticia Ocampos",
+      "link": "https://www.abc.com.py/politica/2026/12/30/caso-luz-candado-querella-adhesiva-contra-santiago-pena-y-pedido-para-incluir-a-leticia-ocampos/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Tue, 29 Dec 2026 15:22:42 +0000",
+      "pubDate": "Wed, 30 Dec 2026 15:10:05 +0000",
       "category": "pais"
     },
     {
-      "title": "Dos popindachos opyta presos  por saquear casas inundadas",
-      "link": "https://www.popular.com.py/2026/12/29/dos-popindachos-opyta-presos-por-saquear-casas-inundadas/",
+      "title": "¿Dora Ceria reemplazará a Luchi García Rubín?",
+      "link": "https://www.popular.com.py/2026/12/30/dora-ceria-reemplazara-a-luchi-garcia-rubin/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Tue, 29 Dec 2026 15:04:08 +0000",
+      "pubDate": "Wed, 30 Dec 2026 15:00:32 +0000",
       "category": "pais"
     },
     {
-      "title": "(VIDEO) ¡Humorista kurepa enamorado de una paraguaya y de ñande tembi’u!",
-      "link": "https://www.popular.com.py/2026/12/29/video-humorista-kurepa-enamorado-de-una-paraguaya-y-de-nande-tembiu/",
+      "title": "¡Atendé qué hará Mily Britez luego de sus shows de este fin de semana!",
+      "link": "https://www.popular.com.py/2026/12/30/atende-que-hara-mily-britez-luego-de-sus-shows-de-este-fin-de-semana/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Tue, 29 Dec 2026 15:02:06 +0000",
+      "pubDate": "Wed, 30 Dec 2026 14:00:36 +0000",
       "category": "pais"
     },
     {
-      "title": "Viruela del ka’i ya oikóma en Itapúa y Padre Hayes",
-      "link": "https://www.popular.com.py/2026/12/29/viruela-del-kai-ya-oikoma-en-itapua-y-padre-hayes/",
+      "title": "Trancan farra por fin de año tras feroz requisa en la cárcel",
+      "link": "https://www.popular.com.py/2026/12/30/trancan-farra-por-fin-de-ano-tras-feroz-requisa-en-la-carcel/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Tue, 29 Dec 2026 15:00:44 +0000",
+      "pubDate": "Wed, 30 Dec 2026 13:51:51 +0000",
       "category": "pais"
     },
     {
-      "title": "Jueza ordenó a cole la matrículacion de péndex con TDAH",
-      "link": "https://www.popular.com.py/2026/12/29/jueza-ordeno-a-cole-la-matriculacion-de-pendex-con-tdah/",
+      "title": "Más de 142 mil pasajeros ohasáva por la exterminal ",
+      "link": "https://www.popular.com.py/2026/12/30/mas-de-142-mil-pasajeros-ohasava-por-la-exterminal/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Tue, 29 Dec 2026 15:00:12 +0000",
+      "pubDate": "Wed, 30 Dec 2026 13:32:37 +0000",
       "category": "pais"
     },
     {
-      "title": "Abogado’i opyta preso tras surtir a golpes  a sus dos hijos dentro de su camioneta",
-      "link": "https://www.popular.com.py/2026/12/29/abogadoi-opyta-preso-tras-surtir-a-golpes-a-sus-dos-hijos-dentro-de-su-camioneta/",
+      "title": "IPS vicheo el Puesto de Salud de Piquete Cué.",
+      "link": "https://www.popular.com.py/2026/12/30/ips-vicheo-el-puesto-de-salud-de-piquete-cue/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Tue, 29 Dec 2026 14:59:11 +0000",
-      "category": "pais"
-    },
-    {
-      "title": "Hallan sin vida a kuimba’e desaparecido",
-      "link": "https://www.popular.com.py/2026/12/29/hallan-sin-vida-a-kuimbae-desaparecido/",
-      "source": "Popular",
-      "sourceDomain": "popular.com.py",
-      "pubDate": "Tue, 29 Dec 2026 14:58:01 +0000",
-      "category": "pais"
-    },
-    {
-      "title": "Hallan sin vida al hombre que intentó cruzar nadando el Aquidabán",
-      "link": "https://www.popular.com.py/2026/12/29/hallan-sin-vida-al-hombre-que-intento-cruzar-nadando-el-aquidaban/",
-      "source": "Popular",
-      "sourceDomain": "popular.com.py",
-      "pubDate": "Tue, 29 Dec 2026 14:57:22 +0000",
+      "pubDate": "Wed, 30 Dec 2026 13:32:14 +0000",
       "category": "pais"
     }
   ]

@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-30T20:59:48.025Z",
+  "checkedAt": "2026-12-31T01:33:01.105Z",
   "sourceUrl": "https://www.meteorologia.gov.py/avisos/",
   "count": 0,
   "alerts": [],
-  "error": "fetch failed"
+  "error": "URL is not a constructor"
 }

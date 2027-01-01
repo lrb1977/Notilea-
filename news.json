@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T16:51:44.508Z",
+  "generatedAt": "2027-01-01T16:58:39.353Z",
   "localFeedUrl": "https://news.google.com/rss/search?q=(%22Nanawa%22%20%22Presidente%20Hayes%22%20OR%20%22Nueva%20Asunci%C3%B3n%22%20%22Presidente%20Hayes%22)%20after%3A2026-01-01&hl=es-419&gl=PY&ceid=PY:es-419",
   "paisSources": [
     "abc.com.py",
@@ -25,19 +25,19 @@
       "category": "barrio"
     },
     {
-      "title": "La crecida del río Paraguay afecta a familias ribereñas en Nanawa y activa tareas de asistencia",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN1hvQTNKMHFFam44aGtGdkdGRlp2QUJmM0Fxd2JvMV90SVAzOVZmRTZxd0xRUGYyTzFKYnhobEwwQmVFN0ptdnIyM2c2VkpqQVlHWUV5LU15QWNvRjNHMk5PN2pDSXNnbHNiNVZneExqM3lreGlPbThFNEUyS1ZvU09XVWhZVlpNTTZGZVJuNF82cUhjRlg5NHkxSmw5T2RjdjJQdldjODQtRThDYXFDcHVnVk1ub0xJaExqZUdZcUw4dlZN?oc=5",
-      "source": "NEA HOY",
-      "sourceDomain": null,
-      "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
-      "category": "barrio"
-    },
-    {
       "title": "Presidente Hayes conoció a los campeones del portal del chaco",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS2s2X0h6UkV1ODVGRFhCR0czbVBsLWhaa1czMlZ0RHlfZXJ4cFJSY0J0OEprdF9YMnNTTXVWZ1F4dWVGS19sZWVCY3lPNHFHWlZhU0JtbnY2V0QzSU54TWt6Zko5QWgxV3lJUzhNRjNqWmUtQlJOWTl0Y3pKOFJhTEZfUkdFUlFKRzhCdjNn?oc=5",
       "source": "Secretaria Nacional de Deportes – SND",
       "sourceDomain": null,
       "pubDate": "Fri, 03 Jul 2026 07:00:00 GMT",
+      "category": "barrio"
+    },
+    {
+      "title": "La crecida del río Paraguay afecta a familias ribereñas en Nanawa y activa tareas de asistencia",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN1hvQTNKMHFFam44aGtGdkdGRlp2QUJmM0Fxd2JvMV90SVAzOVZmRTZxd0xRUGYyTzFKYnhobEwwQmVFN0ptdnIyM2c2VkpqQVlHWUV5LU15QWNvRjNHMk5PN2pDSXNnbHNiNVZneExqM3lreGlPbThFNEUyS1ZvU09XVWhZVlpNTTZGZVJuNF82cUhjRlg5NHkxSmw5T2RjdjJQdldjODQtRThDYXFDcHVnVk1ub0xJaExqZUdZcUw4dlZN?oc=5",
+      "source": "NEA HOY",
+      "sourceDomain": null,
+      "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
       "category": "barrio"
     },
     {
@@ -54,14 +54,6 @@
       "source": "Cámara de Diputados",
       "sourceDomain": null,
       "pubDate": "Thu, 30 Apr 2026 07:00:00 GMT",
-      "category": "barrio"
-    },
-    {
-      "title": "Con el cruce por Clorinda cerrado, así están los pasos fronterizos entre Argentina y Paraguay",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTVNQ3pPdFk4RWw0UmNDYUVtb3phb2d0NEhOUHVhLTl4bWptTkRXV01KLU1rVlNKNFc0MEVOcGlSUzhfVVEzZEZfdTJyS1NoS0MwQVYzZU1BdWJHN3QtLXB0eHNvZ0lqdlNFSVl6d2pRcGZOd0lGcU1PUmE2ZGUtWnpmbnl4Sks5WS1GVG9NZ2tJSVppZFhOOUN1ejg3RE42YmJ6cHk1bWtLS0daVTBRa1d6WjE0NENZVWFDU1V5MDhZSFU?oc=5",
-      "source": "DataChaco",
-      "sourceDomain": null,
-      "pubDate": "Mon, 21 Dec 2026 08:00:00 GMT",
       "category": "barrio"
     },
     {
@@ -97,6 +89,14 @@
       "category": "barrio"
     },
     {
+      "title": "Nanawa: intendente oculta datos y retiene salarios porque tiene respaldo de Bachi, denuncian concejales",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNEpHbnYzbzVtMFVtTG1fSTVrYUlEZEYxLTBocHItSmxJME1BNVBOU2cyV3pMbElxazNWTE9TVVdmeThVclhZRVFzck50SE9ILVczVmsyZzgzN2Nob0dvaDBRYnhmTE1oZnc2aTJRWnZLVkxwWGx0bUNELUYwdU80NHRUaFotMnpiQjFuQVMwX0hYMkRJNGgycWppaWNHTkdnY1Z0aGxYMXRxYWljRmlfTjBNSmdKLWJma2VTNUlPOGJxQ1NWa1ZwejNSTUg3bk9IdVVFMzg0b3FUMU11OUE?oc=5",
+      "source": "ABC Color",
+      "sourceDomain": null,
+      "pubDate": "Fri, 21 Aug 2026 07:00:00 GMT",
+      "category": "barrio"
+    },
+    {
       "title": "No hay respuestas a denuncias contra el intendente de Nanawa",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ0FaT1VvdWlpbnktbXNaS3ZEYmpaaVNoQlZrRTlqN2hJZW1lempib1JRUGUyNVJyQ2hKVlZKeDEwWjVBNTlEd0ItRTJZcmJNT3c2eG5FdHhBc2k0WDNhUnphSF9mUEZxRE51X1Y1aVhsdnJGUzRoVHBmcDM5M2o1a0ZIM2JBajM0QUhsVC1DYmfSAZ4BQVVfeXFMT3ZyWF9sT3BGc2o5Q1VRQ1IyQm9Hb2FHbWh0SXVZRW13UU9ETkpFOXNkWEJza1dJRERQNGNnRUhHdHliOVdVaU5ZdUp3UEJIQ1hPbkhmWFBKOGxrZWFNVVlZSHFFeHpCUjJfQUlPVndMUks3MkxGaEZOZnpGcjdvSE9wcGVVS2h4eTJ1T0paeng5aXd0TVpOa2tqM3BjRWc?oc=5",
       "source": "Última Hora",
@@ -105,131 +105,131 @@
       "category": "barrio"
     },
     {
-      "title": "ANDE informa que normalizó 58 de 62 alimentadores tras tormenta: lo que responden los usuarios",
-      "link": "https://www.abc.com.py/nacionales/2026/12/31/ande-informa-que-normalizo-58-de-62-alimentadores-tras-tormenta-lo-que-responden-los-usuarios/",
+      "title": "Con paciencia de artesano, la balsa comienza a operar en el puerto Tajy",
+      "link": "https://www.abc.com.py/clima/2027/01/01/con-paciencia-de-artesano-la-balsa-comienza-a-operar-en-el-puerto-tajy/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Thu, 31 Dec 2026 16:39:49 +0000",
+      "pubDate": "Fri, 01 Jan 2027 16:31:44 +0000",
       "category": "pais"
     },
     {
-      "title": "¿Habrá vacunatorios abiertos el 1 de enero? Esto informó Salud",
-      "link": "https://www.abc.com.py/nacionales/2026/12/31/habra-vacunatorios-abiertos-el-1-de-enero-esto-informo-salud/",
+      "title": "Violencia y acoso laboral: rigen nuevos protocolos obligatorios del MTESS para empresas desde 2027",
+      "link": "https://www.abc.com.py/nacionales/2027/01/01/violencia-y-acoso-laboral-rigen-nuevos-protocolos-obligatorios-del-mtess-para-empresas-desde-2027/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Thu, 31 Dec 2026 16:37:30 +0000",
+      "pubDate": "Fri, 01 Jan 2027 16:25:43 +0000",
       "category": "pais"
     },
     {
-      "title": "Terminal de ómnibus de Villarrica registra una caída de hasta el 50 % en el movimiento de pasajeros",
-      "link": "https://www.abc.com.py/nacionales/2026/12/31/terminal-de-omnibus-de-villarrica-registra-una-caida-de-hasta-el-50-en-el-movimiento-de-pasajeros/",
+      "title": "Alberdi: vecinos y bomberos repararon la ruta PY19 ante el riesgo de quedar aislados; Villa Oliva casi quedó despoblada por la inundación",
+      "link": "https://www.abc.com.py/clima/2027/01/01/alberdi-vecinos-y-bomberos-repararon-la-ruta-py19-ante-el-riesgo-de-quedar-aislados-villa-oliva-casi-quedo-despoblada-por-la-inundacion/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Thu, 31 Dec 2026 16:36:43 +0000",
+      "pubDate": "Fri, 01 Jan 2027 16:15:41 +0000",
       "category": "pais"
     },
     {
-      "title": "Detectan uno de los tantos aguantaderos de drogas instalados en Ciudad del Este ",
-      "link": "https://www.abc.com.py/policiales/2026/12/31/detectan-uno-de-los-tantos-aguantaderos-de-drogas-instalados-en-ciudad-del-este/",
+      "title": "Salud reporta primeros nacimientos del 2027: una bebé llegó a los 38 segundos de iniciar el año",
+      "link": "https://www.abc.com.py/nacionales/2027/01/01/salud-reporta-primeros-nacimientos-del-2027-una-bebe-llego-a-los-38-segundos-de-iniciar-el-ano/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Thu, 31 Dec 2026 16:11:38 +0000",
+      "pubDate": "Fri, 01 Jan 2027 16:12:34 +0000",
       "category": "pais"
     },
     {
-      "title": "Salud cierra Hospital de Alberdi y traslada servicios a buques de la Armada",
-      "link": "https://www.abc.com.py/nacionales/2026/12/31/salud-cierra-hospital-de-alberdi-y-traslada-servicios-a-buques-de-la-armada/",
+      "title": "Una hora de El Niño demostró la desidia y corrupción de 80 años, afirma Estigarribia",
+      "link": "https://www.abc.com.py/politica/2027/01/01/una-hora-de-el-nino-demostro-la-desidia-y-corrupcion-de-80-anos-afirma-estigarribia/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Thu, 31 Dec 2026 16:10:27 +0000",
+      "pubDate": "Fri, 01 Jan 2027 16:06:48 +0000",
       "category": "pais"
     },
     {
-      "title": "Tarifa de Itaipú: hoy vence el plazo del acuerdo de 2024 y Brasil aún no responde a Paraguay",
-      "link": "https://www.abc.com.py/economia/2026/12/31/tarifa-de-itaipu-hoy-vence-el-plazo-del-acuerdo-de-2024-y-brasil-aun-no-responde-a-paraguay/",
+      "title": "(VIDEO) Modelo y cantante buscan a full reconciliarse… ¡y hay pruebas!",
+      "link": "https://www.popular.com.py/2027/01/01/video-modelo-y-cantante-buscan-a-full-reconciliarse-y-hay-pruebas/",
+      "source": "Popular",
+      "sourceDomain": "popular.com.py",
+      "pubDate": "Fri, 01 Jan 2027 16:00:06 +0000",
+      "category": "pais"
+    },
+    {
+      "title": "Caso Ueno/Itti: Senado insiste, pero el TSJE niega riesgo al padrón o la seguridad electoral",
+      "link": "https://www.abc.com.py/politica/2027/01/01/caso-uenoitti-senado-insiste-pero-el-tsje-niega-riesgo-al-padron-o-la-seguridad-electoral/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Thu, 31 Dec 2026 15:55:25 +0000",
+      "pubDate": "Fri, 01 Jan 2027 16:00:00 +0000",
       "category": "pais"
     },
     {
-      "title": "Inundaciones: Gobierno reconoce que “esto nos supera” y confirma ayuda internacional con Cateura",
-      "link": "https://www.abc.com.py/nacionales/2026/12/31/inundaciones-gobierno-reconoce-que-esto-nos-supera-y-confirma-ayuda-internacional-con-cateura/",
+      "title": "Incendio en Mercado 4 de Asunción expone fallas eléctricas y urge controles de la ANDE",
+      "link": "https://www.abc.com.py/nacionales/2027/01/01/incendio-en-mercado-4-de-asuncion-expone-fallas-electricas-y-urge-controles-de-la-ande/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Thu, 31 Dec 2026 15:54:43 +0000",
+      "pubDate": "Fri, 01 Jan 2027 15:50:31 +0000",
       "category": "pais"
     },
     {
-      "title": "¿Año Nuevo a oscuras? Esto dice la ANDE sobre la reposición de energía tras el temporal",
-      "link": "https://www.abc.com.py/este/2026/12/31/ano-nuevo-a-oscuras-esto-dice-la-ande-sobre-la-reposicion-de-energia-tras-el-temporal/",
+      "title": "Tras el temporal del 8/12, ¿por qué se queman los medidores? Esto dice la ANDE",
+      "link": "https://www.abc.com.py/economia/2027/01/01/tras-el-temporal-del-812-por-que-se-queman-los-medidores-esto-dice-la-ande/",
       "source": "abc.com.py",
       "sourceDomain": "abc.com.py",
-      "pubDate": "Thu, 31 Dec 2026 15:41:38 +0000",
+      "pubDate": "Fri, 01 Jan 2027 15:42:58 +0000",
       "category": "pais"
     },
     {
-      "title": "Tormenta armó sarambi en la frontera: ¡El viento peló la Aduana de Foz!",
-      "link": "https://www.popular.com.py/2026/12/31/tormenta-armo-sarambi-en-la-frontera-el-viento-pelo-la-aduana-de-foz/",
+      "title": "(GALERÍA) ¡Se casó ñande exMiss Mundo!",
+      "link": "https://www.popular.com.py/2027/01/01/galeria-se-caso-nande-exmiss-mundo/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Thu, 31 Dec 2026 13:05:12 +0000",
+      "pubDate": "Fri, 01 Jan 2027 15:07:32 +0000",
       "category": "pais"
     },
     {
-      "title": "¡La quiniela ya salió, che gente!",
-      "link": "https://www.popular.com.py/2026/12/31/la-quiniela-ya-salio-che-gente/",
+      "title": "(GALERÍA) ¡Cuerona ligó demanda, pero se fue a vacacionar a la playa!",
+      "link": "https://www.popular.com.py/2027/01/01/galeria-cuerona-ligo-demanda-pero-se-fue-a-vacacionar-a-la-playa/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Thu, 31 Dec 2026 12:54:50 +0000",
+      "pubDate": "Fri, 01 Jan 2027 14:09:01 +0000",
       "category": "pais"
     },
     {
-      "title": "Ñeembucú: Policia Nacional acompaña a familias afectadas",
-      "link": "https://www.popular.com.py/2026/12/31/neembucu-policia-nacional-acompana-a-familias-afectadas/",
+      "title": "¡Atendé la última macanada del año que se mandó esta periodista!",
+      "link": "https://www.popular.com.py/2027/01/01/atende-la-ultima-macanada-del-ano-que-se-mando-esta-periodista/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Thu, 31 Dec 2026 12:31:32 +0000",
+      "pubDate": "Fri, 01 Jan 2027 13:05:06 +0000",
       "category": "pais"
     },
     {
-      "title": "​A un paso del Año Nuevo: ¡El 677 le puso el moño a la Quiniela nocturna!",
-      "link": "https://www.popular.com.py/2026/12/30/a-un-paso-del-ano-nuevo-el-677-le-puso-el-mono-a-la-quiniela-nocturna/",
+      "title": "(GALERÍA) ¡Paraguaya pasó las fiestas con sus famosos suegros de Hollywood!",
+      "link": "https://www.popular.com.py/2027/01/01/galeria-paraguaya-paso-las-fiestas-con-sus-famosos-suegros-de-hollywood/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Thu, 31 Dec 2026 00:11:55 +0000",
+      "pubDate": "Fri, 01 Jan 2027 12:05:55 +0000",
       "category": "pais"
     },
     {
-      "title": "¡El grupo Nissan Frontier y Club Paraguay unieron fuerza!",
-      "link": "https://www.popular.com.py/2026/12/30/el-grupo-nissan-frontier-club-paraguay-unieron-fuerza/",
+      "title": "(GALERÍA) Julio Enciso: “Para este 2027, le pido a Dios salud, paz, amor y unión para todas las familias”",
+      "link": "https://www.popular.com.py/2027/01/01/galeria-julio-enciso-para-este-2027-le-pido-a-dios-salud-paz-amor-y-union-para-todas-las-familias/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Wed, 30 Dec 2026 21:13:29 +0000",
+      "pubDate": "Fri, 01 Jan 2027 11:06:54 +0000",
       "category": "pais"
     },
     {
-      "title": "(VIDEO) ¡Doña de Iván Torres peló cuerazo luego de ser mamita!",
-      "link": "https://www.popular.com.py/2026/12/30/video-dona-de-ivan-torres-pelo-cuerazo-luego-de-ser-mamita/",
+      "title": "(GALERÍA) ¡Luchi García Rubín renunció a “La mañana de cada día”!",
+      "link": "https://www.popular.com.py/2027/01/01/galeria-luchi-garcia-rubin-renuncio-a-la-manana-de-cada-dia/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Wed, 30 Dec 2026 18:13:08 +0000",
+      "pubDate": "Fri, 01 Jan 2027 10:30:04 +0000",
       "category": "pais"
     },
     {
-      "title": "(VIDEO) ¡Ainara Ávalos he’i que su cábala de Año Nuevo es poner plata “ahí”!",
-      "link": "https://www.popular.com.py/2026/12/30/video-ainara-avalos-hei-que-su-cabala-de-ano-nuevo-es-poner-plata-ahi/",
+      "title": "(VIDEO) ¡Will Fretes le dio “la última lloradita” del año a sus papis!",
+      "link": "https://www.popular.com.py/2027/01/01/video-will-fretes-le-dio-la-ultima-lloradita-del-ano-a-sus-papis/",
       "source": "Popular",
       "sourceDomain": "popular.com.py",
-      "pubDate": "Wed, 30 Dec 2026 17:00:41 +0000",
-      "category": "pais"
-    },
-    {
-      "title": "¡Una Miss solidaria!",
-      "link": "https://www.popular.com.py/2026/12/30/una-miss-solidaria/",
-      "source": "Popular",
-      "sourceDomain": "popular.com.py",
-      "pubDate": "Wed, 30 Dec 2026 16:18:24 +0000",
+      "pubDate": "Fri, 01 Jan 2027 10:13:55 +0000",
       "category": "pais"
     }
   ]
